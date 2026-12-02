@@ -5,7 +5,7 @@ import html, json, os, re, datetime as dt
 from zoneinfo import ZoneInfo
 import feedparser
 
-HOURS = 30   # fenêtre de temps
+HOURS = 24   # fenêtre de temps
 TOP_N = 8    # nombre d'événements dans le paquet
 
 # (nom, zone, url, niveau, angle)
