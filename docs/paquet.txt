@@ -1,6 +1,6 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 02/12/2026 13:42 (heure du Maroc)
+Paquet du 02/12/2026 13:45 (heure du Maroc)
 
 1. Israeli Extremists Attack 2 Churches in West Bank  [Israël, Géopolitique]  (5 source(s) : Al-Monitor (B), BBC - Moyen-Orient (A), BBC - World (A), NYT - Moyen-Orient (A), NYT - World (A))
    Résumé : ROME, Dec 1 (Reuters) - The Vatican on Tuesday condemned arson attacks by Israeli settlers on churches in the occupied West Bank, warning that mounting hostility towards Christians threatened their continued presence in the Holy Land. "We totally condemn actions of this kind. The
@@ -37,14 +37,14 @@ Paquet du 02/12/2026 13:42 (heure du Maroc)
    - BBC - Europe : https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss
    - BBC - USA : https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss
 
-7. French ISIS Propagandist Sentenced to 16 Years in Prison  [Europe]  (3 source(s) : BBC - Europe (A), NYT - Europe (A), NYT - World (A))
-   Résumé : Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.
-   - NYT - World : https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
-   - NYT - Europe : https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
-   - BBC - Europe : https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss
-
-8. Where will Warren Buffett's billions go?  [Géopolitique]  (3 source(s) : BBC - Business (A), BBC - USA (A), BBC - World (A))
+7. Where will Warren Buffett's billions go?  [Géopolitique]  (3 source(s) : BBC - Business (A), BBC - USA (A), BBC - World (A))
    Résumé : Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.
    - BBC - World : https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss
    - BBC - USA : https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss
    - BBC - Business : https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss
+
+8. Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal  [Géopolitique]  (3 source(s) : BBC - Business (A), BBC - USA (A), BBC - World (A))
+   Résumé : The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.
+   - BBC - World : https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss
+   - BBC - USA : https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss
+   - BBC - Business : https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss
