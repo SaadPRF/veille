@@ -147,9 +147,10 @@ def build(groups):
 body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,serif}}main{{max-width:760px;margin:auto;padding:16px}}
 .c{{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:12px 16px;margin:12px 0}}
 .m{{font:13px system-ui;color:var(--a)}}h3{{margin:.3em 0}}ul{{margin:.3em 0;padding-left:1.1em;font:14px system-ui}}
+a{{color:var(--a)}}
 textarea{{width:100%;height:160px;box-sizing:border-box;background:var(--c);color:var(--fg);border:1px solid var(--l);border-radius:8px;padding:8px;font:13px monospace}}
 button{{background:var(--a);color:var(--bg);border:0;border-radius:8px;padding:10px 16px;font:600 15px system-ui;cursor:pointer}}
-</style></head><body><main><h1>Veille du jour</h1><p>Mis à jour le {stamp} (heure du Maroc).</p>
+</style></head><body><main><h1>Veille du jour</h1><p>Mis à jour le {stamp} (heure du Maroc). · <a href="historique/">Historique</a></p>
 <button id="b">Copier le paquet pour Claude</button> <span id="s"></span>
 <textarea id="t" readonly>{html.escape(paquet)}</textarea>{"".join(cards)}
 <script>document.getElementById("b").onclick=function(){{var t=document.getElementById("t");t.select();
@@ -157,12 +158,51 @@ try{{navigator.clipboard.writeText(t.value);}}catch(e){{document.execCommand("co
 </main></body></html>"""
     return paquet,page
 
+ARCH = "docs/archive.json"
+
+def merge_archive(new):
+    old = []
+    if os.path.exists(ARCH):
+        try:
+            old = json.load(open(ARCH, encoding="utf-8"))
+        except Exception:
+            old = []
+    seen = {}
+    for it in old + new:
+        key = it["link"] or it["title"]
+        if key not in seen:          # on garde la première version vue
+            seen[key] = it
+    now = dt.datetime.now(dt.timezone.utc)
+    kept = [it for it in seen.values()
+            if (now - dt.datetime.fromisoformat(it["when"])).total_seconds() <= HOURS * 3600]
+    os.makedirs("docs", exist_ok=True)
+    json.dump(kept, open(ARCH, "w", encoding="utf-8"), ensure_ascii=False)
+    return kept
+
+def save_history(paquet, page):
+    tz = ZoneInfo("Africa/Casablanca")
+    day = dt.datetime.now(tz).strftime("%Y-%m-%d")
+    os.makedirs("docs/historique", exist_ok=True)
+    open(f"docs/historique/{day}.html", "w", encoding="utf-8").write(
+        page.replace('href="historique/"', 'href="./"'))
+    open(f"docs/historique/{day}.txt", "w", encoding="utf-8").write(paquet)
+    days = sorted({f[:-5] for f in os.listdir("docs/historique")
+                   if f.endswith(".html") and f != "index.html"}, reverse=True)
+    li = "".join(f'<li><a href="{d}.html">{d}</a> · <a href="{d}.txt">paquet</a></li>' for d in days)
+    index = ('<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">'
+             '<meta name="viewport" content="width=device-width,initial-scale=1">'
+             '<title>Historique</title><style>body{font:16px/1.8 Georgia,serif;max-width:760px;'
+             'margin:auto;padding:16px}</style></head><body><h1>Historique</h1>'
+             '<p><a href="../">← Veille du jour</a></p><ul>' + li + '</ul></body></html>')
+    open("docs/historique/index.html", "w", encoding="utf-8").write(index)
+
 def main():
-    items,report=fetch(); groups=cluster(items); paquet,page=build(groups)
+    items,report=fetch(); items=merge_archive(items); groups=cluster(items); paquet,page=build(groups)
     os.makedirs("docs",exist_ok=True)
     open("docs/paquet.txt","w",encoding="utf-8").write(paquet)
     open("docs/index.html","w",encoding="utf-8").write(page)
     open("docs/sources.txt","w",encoding="utf-8").write("\n".join(sorted(report)))
+    save_history(paquet,page)
     ko=sum(r.startswith("KO") for r in report)
     print(len(items),"articles,",len(groups),"événements,",ko,"flux en erreur sur",len(report))
 
