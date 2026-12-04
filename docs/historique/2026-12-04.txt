@@ -1,0 +1,42 @@
+Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
+
+Paquet du 04/12/2026 08:44 (heure du Maroc)
+
+1. En image, Jensen Huang entendu au Congrès américain sur l’affaire Nvidia  [USA, Géopolitique]  (5 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A), Le Monde - Économie (A), RFI (A))
+   Résumé : Au cœur de l’affaire qui plonge le géant des semi-conducteurs et son patron dans la tourmente réside la possibilité que des puces aient été détournées vers la Chine, rivale principale des Etats-Unis dans la course mondiale à l’intelligence artificielle (IA), malgré les restrictio
+   - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/03/en-image-jensen-huang-entendu-au-congres-americain-sur-l-affaire-nvidia_6817949_3210.html
+   - Euronews FR : https://fr.euronews.com/2026/12/03/le-patron-de-nvidia-admet-la-contrebande-dordinateurs-a-puces-lors-dune-audition-au-senat
+   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat
+
+2. Le centre de Riyad touché pour la première fois par une frappe attribuée aux Houthis  [Iran, Golfe]  (2 source(s) : France 24 (A), RFI (A))
+   Résumé : Les tensions se poursuivent entre les Houthis du Yémen et l'Arabie saoudite. Riyad a accusé jeudi 3 décembre les combattants pro-iraniens d'avoir ciblé la capitale saoudienne : car pour la première fois, le centre-ville de Riyad a été touché. Selon la protection civile, deux Saou
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20261203-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-attribu%C3%A9e-aux-houthis
+   - France 24 : https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis
+
+3. Make Europe great again: how the rising far right wants to emulate America  [Algérie/Espagne, Europe, USA, Économie] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+   Résumé : Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump’s playbook. But will Europeans accept more threadbare states? France is in flames. Spain’s far-right Vox party just got a shot at government. Germany’s extreme Alternative für Deutschland (Af
+   - The Guardian - World : https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis
+
+4. Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder  [Économie]  (3 source(s) : Al Jazeera (B), BBC - World (A), The Guardian - World (A))
+   Résumé : The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of he
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois
+   - BBC - World : https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss
+
+5. Face à la flotte fantôme russe, une quarantaine de pays se réunissent à Paris  [Europe, Économie, Géopolitique]  (2 source(s) : Euronews FR (B), RFI (A))
+   Résumé : Ce vendredi 4 décembre, Paris accueille une réunion ministérielle consacrée à la flotte fantôme russe et aux moyens de freiner ses activités. La rencontre est coprésidée par la France et le Royaume-Uni, dans un contexte où plusieurs pays cherchent à compliquer les opérations de c
+   - RFI : https://www.rfi.fr/fr/%C3%A9conomie/20261204-face-%C3%A0-la-flotte-fant%C3%B4me-russe-une-quarantaine-de-pays-se-r%C3%A9unissent-%C3%A0-paris
+   - Euronews FR : https://fr.euronews.com/2026/12/04/face-a-la-flotte-fantome-russe-une-quarantaine-de-pays-se-reunissent-a-paris
+
+6. Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets  [Iran, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : NYT - Moyen-Orient (A))
+   Résumé : The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.
+   - NYT - Moyen-Orient : https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
+
+7. Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live  [Algérie/Espagne, Europe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+   Résumé : Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over 
+   - The Guardian - World : https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates
+
+8. Nvidia sous pression après l’audition de Jensen Huang, avant un rapport clé aux régulateurs US  [USA, Géopolitique]  (2 source(s) : Euronews FR (B), France 24 (A))
+   Résumé : Le patron de Nvidia, Jensen Huang, reconnaît que des puces de son entreprise ont été introduites clandestinement en Chine. Auditionné au Sénat américain, il écarte toute responsabilité de la société Megaspeed. Entre soupçons d’espionnage, liens avec Donald Trump et enjeux de sécu
+   - Euronews FR : https://fr.euronews.com/2026/12/04/nvidia-sous-pression-apres-laudition-de-jensen-huang-avant-un-rapport-cle-aux-regulateurs
+   - France 24 : https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux
