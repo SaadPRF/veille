@@ -1,18 +1,18 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 05/12/2026 20:32 (heure du Maroc)
+Paquet du 06/12/2026 02:22 (heure du Maroc)
 
-1. Trump says pilot rescued after F-16 lost near Iran  [USA, Iran, Golfe, Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - USA (A), NYT - Moyen-Orient (A))
-   Résumé : US President Donald Trump said on Friday the pilot of an F-16 was recovered and is in "great shape" after the warplane was lost near Iran. The pilot is "in good shape -- great shape actually," Trump told reporters, adding that it was unclear what caused the loss of the aircraft. 
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss
-   - BBC - USA : https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss
+1. US military executes former army major Nidal Hasan by firing squad  [Géopolitique]  (6 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - World (A), CNBC (B), Middle East Eye (C), NYT - Politics (A))
+   Résumé : US military executes former army major Nidal Hasan by firing squad A firing squad executed Nidal Malik Hasan, a former US Army major, according to an army statement, marking the first time the US military has put a soldier to death in 65 years. The former military psychiatrist, 5
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/us-military-executes-former-army-major-nidal-hasan-firing-squad
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss
+   - BBC - World : https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss
 
-2. From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?  [USA]  (5 source(s) : Al Jazeera (B), BBC - USA (A), BBC - World (A), CNBC (B), NYT - Politics (A))
+2. Who is Mike Waltz, Donald Trump’s new White House press secretary?  [USA]  (5 source(s) : Al Jazeera (B), BBC - USA (A), BBC - World (A), CNBC (B), NYT - Politics (A))
    Résumé : Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss
    - BBC - World : https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss
    - Al Jazeera : https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss
-   - CNBC : https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html
 
 3. L'ambassadeur américain à l'ONU Mike Waltz nommé porte-parole de la Maison Blanche  [USA]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A), RFI (A))
    Résumé : L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité nationale en mai 2025 après avoir diffusé par inadvertance des
@@ -20,11 +20,10 @@ Paquet du 05/12/2026 20:32 (heure du Maroc)
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261205-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche
    - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche
 
-4. US military executes Fort Hood attacker by firing squad  [Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - World (A), NYT - Politics (A))
-   Résumé : By Phil Stewart FORT HOOD, Texas, Dec 5 (Reuters) - The US Army prepared on Saturday for a firing squad execution ofNidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood, Texas, 17 years ago in the deadliest shooting rampage on a US military base. Hasan will
-   - BBC - World : https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
+4. Trump says pilot rescued after F-16 lost near Iran  [USA, Iran, Golfe, Géopolitique]  (2 source(s) : Al Jazeera (B), Al-Monitor (B))
+   Résumé : US President Donald Trump said on Friday the pilot of an F-16 was recovered and is in "great shape" after the warplane was lost near Iran. The pilot is "in good shape -- great shape actually," Trump told reporters, adding that it was unclear what caused the loss of the aircraft. 
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss
 
 5. Un pilote américain de F-16 secouru après un crash près de l'Iran  [USA, Iran]  (2 source(s) : France 24 (A), RFI (A))
    Résumé : Un pilote de F-16 a été secouru après le crash de son avion aux abords du détroit d'Ormuz, près de l'Iran, a annoncé samedi le président américain, Donald Trump. Le Pentagone a ouvert une enquête pour déterminer les causes de l'incident, alors que l'Iran estime que l'appareil a é
