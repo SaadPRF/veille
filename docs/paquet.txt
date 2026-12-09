@@ -1,48 +1,51 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 08/12/2026 18:32 (heure du Maroc)
+Paquet du 09/12/2026 05:51 (heure du Maroc)
 
-1. Far-Right Party to Govern Part of Germany for 1st Time Since 1945  [Europe, USA, Géopolitique]  (3 source(s) : BBC - World (A), NYT - World (A), The Guardian - World (A))
+1. Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh  [Iran, Golfe, Géopolitique]  (5 source(s) : Al Jazeera (B), Al-Monitor (B), Middle East Eye (C), NYT - World (A), The Guardian - World (A))
+   Résumé : Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Ira
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
+   - NYT - World : https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning
+
+2. EN DIRECT, budget de la Sécurité sociale : suivez les réactions au lendemain de l’annonce du recours au 49.3 par Sébastien Lecornu sur la première partie du texte, qui a provoqué le dépôt de deux motions de censure  [Europe, Économie]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - Politique (A), RFI (A))
+   Résumé : Mesure phare du texte initial, la désindexation de deux tiers des pensions de retraite sur l’inflation a été abandonnée par le gouvernement. Le texte visera un déficit pour la Sécurité sociale de 14 milliards d’euros, contre 21,8 milliards en 2026, selon le premier ministre. Les 
+   - Le Monde - Politique : https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-de-la-securite-sociale-suivez-les-reactions-au-lendemain-de-l-annonce-du-recours-au-49-3-par-sebastien-lecornu-sur-la-premiere-partie-du-texte-qui-a-provoque-le-depot-de-deux-motions-de-censure_6819389_823448.html
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale
+   - Le Monde - Politique : https://www.lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html
+
+3. Far-Right Party to Govern Part of Germany for 1st Time Since 1945  [Europe, USA, Géopolitique]  (3 source(s) : BBC - World (A), NYT - World (A), The Guardian - World (A))
    Résumé : German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament 
    - NYT - World : https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
    - NYT - World : https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
    - BBC - World : https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss
 
-2. Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down  [USA, Économie, Géopolitique]  (3 source(s) : BBC - USA (A), CNBC (B), NYT - Politics (A))
-   Résumé : Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.
-   - CNBC : https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html
-   - BBC - USA : https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
+4. États-Unis: la démocrate Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028  [Autre]  (4 source(s) : BBC - World (A), France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Figure majeure de la gauche américaine, ancienne serveuse devenue députée, Alexandria Ocasio-Cortez a annoncé mardi sa candidature pour un poste au Sénat en 2028. Elle met ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.
+   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261209-%C3%A9tats-unis-la-d%C3%A9mocrate-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss
 
-3. Sébastien Lecornu engage un 49.3 sur le budget de la Sécurité sociale  [Europe, Économie]  (3 source(s) : Euronews FR (B), France 24 (A), Le Monde - Politique (A))
-   Résumé : Mesure phare du texte initial, la désindexation de deux tiers des pensions de retraite sur l’inflation a été abandonnée par le gouvernement. Le texte visera un déficit pour la Sécurité sociale de 14 milliards d’euros, contre 21,8 milliards en 2026, a également annoncé le premier 
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale
-   - Le Monde - Politique : https://www.lemonde.fr/politique/video/2026/12/08/en-images-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale_6819527_823448.html
-   - Le Monde - Politique : https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html
+5. US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal  [USA, Golfe, Géopolitique]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - Politics (A))
+   Résumé : By Patricia Zengerle WASHINGTON, Dec 8 (Reuters) - The Republican-led US Senate narrowly rejected a resolution on Tuesday that would have blocked a civilian nuclear cooperation agreement with Saudi Arabia, but the measure's Democratic sponsors said they would revisit the issue wh
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/us-senate-narrowly-rejects-bid-stop-trumps-saudi-nuclear-deal
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss
+   - NYT - Politics : https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html
 
-4. Pourquoi l’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis 1949, marque une rupture historique  [Europe, Géopolitique]  (3 source(s) : Euronews FR (B), Le Monde - International (A), RFI (A))
-   Résumé : L’élu d’Alternative für Deutschland a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d’entre eux sont possiblement issus du parti chrétien-démocrat
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html
-   - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html
+6. En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection en Saxe-Anhalt  [Europe, Géopolitique]  (3 source(s) : Euronews FR (B), Le Monde - International (A), RFI (A))
+   Résumé : L'élection d'Ulrich Siegmund à la tête de la Saxe-Anhalt, mardi 8 décembre, a provoqué un choc en Allemagne. L'AfD peut désormais appliquer une partie de son programme radical. Le chancelier Friedrich Merz en sort fragilisé, tandis qu'à Magdebourg, la rue se divise entre partisan
+   - RFI : https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt
    - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html
+   - RFI : https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945
 
-5. Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party  [Israël, Géopolitique]  (3 source(s) : Al-Monitor (B), NYT - World (A), The Guardian - World (A))
+7. Allemagne : pour son nouveau gouvernement d’extrême droite en Saxe-Anhalt, le dirigeant de l’AfD, Ulrich Siegmund, choisit exclusivement des hommes  [Europe, Géopolitique]  (3 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A))
+   Résumé : Un peu plus de trois mois après la victoire de l’AfD aux élections régionales, Ulrich Siegmund a été élu mardi ministre-président de Saxe-Anhalt au second tour par le Parlement régional. C’est la première fois depuis la fondation de la République fédérale d’Allemagne en 1949 qu’u
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-dans-l-allemagne-d-apr%C3%A8s-guerre
+   - Euronews FR : https://fr.euronews.com/video/2026/12/08/ulrich-siegmund-afd-elu-et-investi-ministre-president-de-saxe-anhalt
+
+8. Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party  [Israël, Géopolitique]  (3 source(s) : Al-Monitor (B), NYT - World (A), The Guardian - World (A))
    Résumé : Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clea
    - NYT - World : https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/israels-eisenkot-nears-deal-ultra-orthodox-oust-netanyahu
-
-6. Hybrid vehicle imports: Europe tightens the screws, Morocco bears the brunt  [Maroc, Europe, USA, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : TelQuel (B))
-   Résumé : Brussels has just imposed a cap on hybrid vehicle imports from Morocco for the next six months. The Kingdom is once again caught in the crossfire of Europe’s mistrust of China. Adil Zaidi, president of the Automobile Federation, and Renault Morocco are calling for a closer assess
-   - TelQuel : https://telquel.ma/2026/12/08/hybrid-vehicle-imports-europe-tightens-the-screws-morocco-bears-the-brunt_2020153
-
-7. Royaume-Uni : les moins de 16 ans bannis des réseaux sociaux à partir du 26 mai 2027  [Europe]  (3 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A))
-   Résumé : La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Str
-   - Euronews FR : https://fr.euronews.com/2026/12/08/royaume-uni-les-moins-de-16-ans-bannis-des-reseaux-sociaux-a-partir-du-26-mai-2027
-   - Le Monde - International : https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html
-   - France 24 : https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027
-
-8. US imposes more Iran-related sanctions  [USA, Iran, Économie, Géopolitique]  (2 source(s) : Al-Monitor (B), Middle East Eye (C))
-   Résumé : US imposes more Iran-related sanctions The US issued new Iran-related sanctions, targeting dozens of people, entities and vessels, according to an update on the US Treasury Department website on Tuesday. Among those affected were several entities based in the UK, Moldova and Hong
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/us-imposes-more-iran-related-sanctions
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/bessent-says-irans-economy-collapsing-more-sanctions-target-oil-transport
