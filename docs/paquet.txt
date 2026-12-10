@@ -1,46 +1,50 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 09/12/2026 21:07 (heure du Maroc)
+Paquet du 10/12/2026 09:43 (heure du Maroc)
 
-1. Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh  [Iran, Golfe, Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - World (A), The Guardian - World (A))
-   Résumé : Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Ira
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia
-   - NYT - World : https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss
+1. Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?  [Europe, Économie, Géopolitique]  (3 source(s) : Al Jazeera (B), BBC - World (A), The Guardian - World (A))
+   Résumé : In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yes
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next
+   - BBC - World : https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss
+   - Al Jazeera : https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss
 
-2. US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal  [USA, Golfe, Géopolitique]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - Politics (A))
-   Résumé : By Patricia Zengerle WASHINGTON, Dec 8 (Reuters) - The Republican-led US Senate narrowly rejected a resolution on Tuesday that would have blocked a civilian nuclear cooperation agreement with Saudi Arabia, but the measure's Democratic sponsors said they would revisit the issue wh
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/us-senate-narrowly-rejects-bid-stop-trumps-saudi-nuclear-deal
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html
+2. Colombia’s President Says He Was Targeted in a Drone Attack  [Golfe]  (3 source(s) : BBC - World (A), NYT - World (A), The Guardian - World (A))
+   Résumé : One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another serious
+   - NYT - World : https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack
 
-3. Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails  [USA, Iran, Golfe, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
-   Résumé : Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto
-   - The Guardian - World : https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia
+3. Nvidia ramène le salaire de Jensen Huang à un dollar après sa réintégration  [Économie, Géopolitique]  (3 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A))
+   Résumé : Dans son rapport trimestriel, Nvidia annonce que le salaire de son patron, Jensen Huang, sera ramené à un dollar. Dans un document distinct, le fabricant de puces indique également s'exposer à de lourdes amendes et sanctions en cas de violation des restrictions américaines à l'ex
+   - Euronews FR : https://fr.euronews.com/2026/12/10/nvidia-ramene-le-salaire-de-jensen-huang-a-un-dollar-apres-sa-reintegration
+   - France 24 : https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html
 
-4. Saudi skyscraper hit by Houthi strike, with at least 13 wounded  [Iran, Golfe, Géopolitique]  (2 source(s) : BBC - World (A), Middle East Eye (C))
+4. Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record  [Autre]  (4 source(s) : Arab News (C), BBC - World (A), CNBC (B), NYT - Europe (A))
+   Résumé : Princess Diana’s famous ‘revenge dress’ was sold at Sotheby’s auction for nearly $7.2 million. The dress, worn during a pivotal moment of her life, was purchased by an unnamed institution.
+   - CNBC : https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html
+   - NYT - Europe : https://www.nytimes.com/2026/12/08/style/princess-diana-revenge-dress-auction.html
+   - Arab News : https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883
+
+5. Colombie: le président dénonce un «attentat terroriste» après une attaque contre son hélicoptère  [Autre]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Le président colombien Abelardo de la Espriella a échappé mercredi 9 décembre à une attaque au drone visant son hélicoptère à Pasto, dans le sud-ouest du pays. L'engin explosif s'est écrasé sur une maison voisine, tuant une femme et blessant grièvement une autre personne. Le chef
+   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261210-colombie-le-pr%C3%A9sident-d%C3%A9nonce-un-attentat-terroriste-apr%C3%A8s-une-attaque-contre-son-h%C3%A9licopt%C3%A8re
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html
+   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re
+
+6. The House passes a short-term government funding bill to avoid a looming shutdown  [Iran, Géopolitique]  (3 source(s) : Al Jazeera (B), Arab News (C), NYT - Politics (A))
+   Résumé : The House passed a short-term funding bill to keep the government running through March 19, aiming to prevent a shutdown. The Senate is considering a more comprehensive package.
+   - Arab News : https://www.arabnews.com/world/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown-3015884
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss
+   - NYT - Politics : https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
+
+7. Saudi skyscraper hit by Houthi strike, with at least 13 wounded  [Iran, Golfe, Géopolitique]  (2 source(s) : BBC - World (A), Middle East Eye (C))
    Résumé : Saudi skyscraper hit by Houthi strike, with at least 13 wounded Yemen' s Houthis struck one of the Saudi capital's tallest skyscrapers on Wednesday, wounding at least 13 people and causing serious structural damage to a landmark building. The attack is the fifth by the Houthis, a
    - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded
    - Middle East Eye : https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded
    - BBC - World : https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss
 
-5. Fed raises interest rates as Trump demands a cut - here's what it means  [USA, Économie]  (2 source(s) : BBC - USA (A), NYT - Economy (A))
+8. Fed raises interest rates as Trump demands a cut - here's what it means  [USA, Économie]  (2 source(s) : BBC - USA (A), NYT - Economy (A))
    Résumé : Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”
    - BBC - USA : https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss
    - NYT - Economy : https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
-
-6. Rescapée du camp d’Auschwitz-Birkenau et passeuse de mémoire, Ginette Kolinka est décédée à 101 ans  [Autre]  (3 source(s) : Euronews FR (B), France 24 (A), RFI (A))
-   Résumé : Ginette Kolinka, née le 4 février 1925 à Paris, s'est éteinte ce 9 décembre. Rescapée du camp nazi d’Auschwitz, elle a consacré les dernières décennies de sa vie à témoigner inlassablement de l'horreur de la Shoah, devenant une figure essentielle de la mémoire collective français
-   - Euronews FR : https://fr.euronews.com/2026/12/09/rescapee-du-camp-dauschwitz-birkenau-et-passeuse-de-memoire-ginette-kolinka-est-decedee-a-
-   - RFI : https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans
-   - France 24 : https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans
-
-7. US House passes stopgap funding bill as government shutdown looms  [Iran, Géopolitique]  (2 source(s) : Al Jazeera (B), NYT - Politics (A))
-   Résumé : The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
-
-8. Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements  [Europe]  (2 source(s) : France 24 (A), RFI (A))
-   Résumé : 1 000 lycéens exclus définitivement : c'est le bilan des mesures disciplinaires prises depuis le début de la mobilisation, selon le ministre de l'Éducation nationale. Une réponse jugée disproportionnée par certains, alors que les conseils de discipline, où l'administration est mi
-   - RFI : https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements
-   - France 24 : https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre
