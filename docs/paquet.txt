@@ -1,44 +1,46 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 11/12/2026 23:35 (heure du Maroc)
+Paquet du 12/12/2026 14:51 (heure du Maroc)
 
-1. Can Gadi Eisenkot deliver political change in Israel?  [Israël]  (4 source(s) : Al Jazeera (B), BBC - World (A), CNBC (B), NYT - World (A))
-   Résumé : Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”
-   - Al Jazeera : https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss
-   - CNBC : https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html
-   - BBC - World : https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss
+1. Carles Puigdemont de retour en Espagne : pourquoi maintenant ?  [Algérie/Espagne, Europe]  (3 source(s) : Euronews FR (B), France 24 (A), RFI (A))
+   Résumé : Le dirigeant indépendantiste catalan Carles Puigdemont est rentré samedi 12 décembre en Espagne, neuf ans après son départ précipité à la suite de la tentative avortée de sécession de la Catalogne et à quelques semaines du retour attendu de la droite au pouvoir à Madrid. Notre in
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261212-carles-puigdemont-de-retour-en-espagne-la-page-a-%C3%A9t%C3%A9-tourn%C3%A9e
+   - Euronews FR : https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil
+   - RFI : https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone
 
-2. Oil Prices Drop to Lowest Level in Months  [Israël, Iran, Économie, Géopolitique]  (2 source(s) : NYT - Moyen-Orient (A), The Guardian - Business (A))
-   Résumé : Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister. 
-   - NYT - Moyen-Orient : https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
-   - The Guardian - Business : https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates
+2. En Serbie, de puissantes déflagrations dans une usine d’explosifs font au moins 11 morts et 1 600 blessés  [Autre]  (4 source(s) : Euronews FR (B), France 24 (A), Hespress FR (B), Le Monde - International (A))
+   Résumé : Une violente déflagration survenue dans la nuit de vendredi à samedi 12 décembre dans une usine d'explosifs près de Belgrade en Serbie a fait des morts et environ 700 blessés, causant d'importants dégâts et conduisant les autorités à évacuer la population. Notre correspondant Lau
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs-1
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs
 
-3. Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents  [Israël]  (3 source(s) : Hespress FR (B), Le Monde - International (A), RFI (A))
-   Résumé : À peine investi, le nouveau gouvernement israélien de Gadi Eisenkot a annoncé vendredi 11 décembre son intention de rétablir la détention administrative pour les colons auteurs de violences en Cisjordanie occupée. Une mesure très symbolique, destinée notamment aux chancelleries é
-   - RFI : https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents
-   - Hespress FR : https://fr.hespress.com/500029-israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netanyahu-ne-desarme-pas.html
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/11/israel-le-gouvernement-de-gadi-eisenkot-veut-retablir-la-detention-administrative-pour-les-colons-violents_6820712_3210.html
+3. Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump  [Europe, USA, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
+   Résumé : Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour du 25 décembre, est encore à l'étude. Cet
+   - RFI : https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump
+   - Le Monde - International : https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html
 
-4. Senate moves closer to averting US government shutdown  [Iran, Géopolitique]  (2 source(s) : BBC - USA (A), NYT - Politics (A))
+4. L'équipe de France fixée sur son sort après le tirage du Mondial féminin 2027  [Algérie/Espagne, Europe]  (2 source(s) : France 24 (A), RFI (A))
+   Résumé : Le tirage au sort de la phase de groupes de la Coupe du monde féminine 2027 a lieu ce vendredi 11 décembre à Rio de Janeiro, au Brésil. Placée dans le chapeau 1, l’Équipe de France était assurée d’éviter les cadors comme l’Espagne (tenante du titre), les États-Unis ou encore l’An
+   - France 24 : https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon
+   - RFI : https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort
+
+5. Russie-Ukraine : l'UE soutient la perspective de deux courtes trêves pour Noël et le Nouvel An  [Europe, Économie, Géopolitique]  (2 source(s) : Euronews FR (B), France 24 (A))
+   Résumé : Le président du Conseil européen, António Costa, estime qu'un cessez-le-feu au Nouvel An et à Noël pourrait ouvrir la voie à une paix durable. Il recevra jeudi Volodymyr Zelensky à Bruxelles pour discuter du soutien européen à l'Ukraine.
+   - Euronews FR : https://fr.euronews.com/2026/12/12/russie-ukraine-lue-soutient-la-perspective-de-deux-courtes-treves-pour-noel-et-le-nouvel-a
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-tr%C3%AAves-de-no%C3%ABl-en-discussion
+
+6. Senate moves closer to averting US government shutdown  [Iran, Géopolitique]  (2 source(s) : BBC - USA (A), NYT - Politics (A))
    Résumé : The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.
    - BBC - USA : https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss
    - NYT - Politics : https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
 
-5. U.S. House advances resolution to halt Iran war as government shutdown looms  [USA, Iran, Géopolitique]  (2 source(s) : Al-Monitor (B), CNBC (B))
-   Résumé : By Patricia Zengerle WASHINGTON, Dec 10 (Reuters) - The US House of Representatives on Thursday narrowly backed a resolution aiming to stop the Iran war unless hostilities are authorized by Congress, weeks after sweeping Republican defeats in midterm elections that reflected vote
-   - CNBC : https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/us-house-backs-resolution-seeking-end-iran-war
+7. Boxe : Anthony Joshua bat Tyson Fury aux points et remporte la ceinture vacante WBA "super"  [Autre]  (3 source(s) : Euronews FR (B), Le Monde - International (A), RFI (A))
+   Résumé : « Quelqu’un doit gagner et quelqu’un doit perdre et j’ai été le meilleur ce soir. Je fanfaronne un peu mais je respecte Tyson et son équipe, et je suis juste heureux de la victoire », a affirmé sur le ring le boxeur de Londres, devenu triple champion du monde des lourds.
+   - Euronews FR : https://fr.euronews.com/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-et-remporte-la-ceinture-vacante-wba-super
+   - Le Monde - International : https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html
+   - RFI : https://www.rfi.fr/fr/sports/20261212-boxe-anthony-joshua-bat-son-rival-tyson-fury-aux-points-par-d%C3%A9cision-majoritaire
 
-6. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu  [USA, Israël]  (2 source(s) : Al Jazeera (B), BBC - World (A))
-   Résumé : The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
-   - BBC - World : https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss
-
-7. Oil price falls to lowest since August on US-Iran war peace hopes  [Israël, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : BBC - Business (A))
-   Résumé : Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.
-   - BBC - Business : https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss
-
-8. Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump  [USA, Géopolitique]  (2 source(s) : Euronews FR (B), RFI (A))
-   Résumé : Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour du 25 décembre, est encore à l'étude. Cet
-   - RFI : https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump
-   - Euronews FR : https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d
+8. Gaza doctors save baby delivered from mother killed in Israeli air strike  [Israël, Golfe]  (2 source(s) : BBC - World (A), Middle East Eye (C))
+   Résumé : Gaza doctors deliver baby from mother killed in Israeli strike, report says Doctors in Gaza delivered a baby from a woman’s womb after she and her husband were killed in an Israeli strike on Saturday morning, Palestinian media reported. The Palestinian news agency Wafa reported, 
+   - BBC - World : https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/gaza-doctors-deliver-baby-mother-killed-israeli-strike-report-says
