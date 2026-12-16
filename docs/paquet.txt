@@ -1,46 +1,47 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 16/12/2026 05:58 (heure du Maroc)
+Paquet du 16/12/2026 17:17 (heure du Maroc)
 
-1. De Rabat à Washington, l'ascension discrète de Zineb Bentahila, première ambassadrice du Maroc en Israël  [Maroc, USA, Israël]  (2 source(s) : Le Monde - International (A), TelQuel (B))
-   Résumé : Nommée le 14 décembre, Zineb Bentahila devient la première ambassadrice du Maroc en Israël. Bourreau de travail, fine plume et négociatrice coriace sous des dehors discrets : portrait de la diplomate de 45 ans qui, jusque-là, faisait tourner l’ambassade du Maroc à Washington. Pen
-   - TelQuel : https://telquel.ma/2026/12/15/de-rabat-a-washington-lascension-discrete-de-zineb-bentahila-premiere-ambassadrice-du-maroc-en-israel_2022998
-   - Le Monde - International : https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html
+1. Guerre en Ukraine : Emmanuel Macron répond à Donald Trump  [Europe, USA, Économie, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
+   Résumé : Écarté du sommet du G20, le président ukrainien Volodymyr Zelensky est à Paris ce mercredi 16 décembre pour faire le point avec son homologue français Emmanuel Macron sur l’état d’avancement d’un projet ukraino-européen d’intercepteur de missiles balistiques et drones russes. “S’
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump
+   - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html
 
-2. Au G20, les images du face-à-face entre Vladimir Poutine et les Européens  [USA, Économie, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
-   Résumé : Les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a accusé ses voisins d’être responsables de la guerre en Ukraine. Mais Vladimir Poutine avait éteint son écran dès la fin de 
-   - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html
-   - RFI : https://www.rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine
+2. En Syrie, deux Casques bleus népalais tués dans une frappe "accidentelle" israélienne  [Israël]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Israël a annoncé, mercredi, la mort de deux Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélien, Gadi Eisenkot, a dit exprimer "ses profonds regrets" et l'armée israélienne a
+   - France 24 : https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html
 
-3. US Border Patrol agent charged with murder of Alex Pretti  [USA]  (3 source(s) : Al Jazeera (B), BBC - USA (A), CNBC (B))
+3. L'UE trouve un accord sur les quotas de pêche pour 2027, avec une diminution de la sole  [Europe, Golfe, Économie]  (2 source(s) : Le Monde - Économie (A), RFI (A))
+   Résumé : Les pays de l'Union européenne ont trouvé un accord dans la nuit de mardi à mercredi sur les quotas de pêche en 2027, avec une baisse des captures de soles dans le golfe de Gascogne, mais inférieure à ce que proposait Bruxelles.
+   - RFI : https://www.rfi.fr/fr/europe/20261216-l-ue-trouve-un-accord-sur-les-quotas-de-p%C3%AAche-pour-2027-avec-une-diminution-de-la-sole
+   - Le Monde - Économie : https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html
+
+4. Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case  [USA]  (3 source(s) : BBC - World (A), CNBC (B), NYT - Politics (A))
+   Résumé : President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.
+   - CNBC : https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss
+   - NYT - Politics : https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
+
+5. ‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened  [Europe, USA, Golfe, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+   Résumé : French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several
+   - The Guardian - World : https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news
+
+6. Israël : Gadi Eisenkot promet de sévir contre les violences racistes visant les citoyens arabes  [Israël]  (3 source(s) : Euronews FR (B), Hespress FR (B), Le Monde - International (A))
+   Résumé : Le Premier ministre israélien Gadi Eisenkot a annoncé mercredi sa volonté de réprimer les violences à caractère raciste visant les citoyens arabes, après des agressions survenues à Jérusalem et à Tel-Aviv lors de manifestations de partisans de Benyamin Netanyahou. Quatre suspects
+   - Hespress FR : https://fr.hespress.com/500643-israel-gadi-eisenkot-promet-de-sevir-contre-les-violences-racistes-visant-les-citoyens-arabes.html
+   - Euronews FR : https://fr.euronews.com/2026/12/16/israel-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-arabes
+   - Le Monde - International : https://www.lemonde.fr/podcasts/article/2026/12/16/israel-avec-gadi-eisenkot-la-fin-de-l-ere-netanyahou_6822130_5463015.html
+
+7. Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap  [USA, Géopolitique]  (2 source(s) : BBC - World (A), NYT - World (A))
+   Résumé : Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.
+   - NYT - World : https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss
+   - BBC - World : https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss
+
+8. US Border Patrol agent charged with murder of Alex Pretti  [USA]  (3 source(s) : Al Jazeera (B), BBC - USA (A), CNBC (B))
    Résumé : The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.
    - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
    - CNBC : https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html
    - BBC - USA : https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss
-
-4. Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre  [Europe, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un nouveau transfert prévu mercredi concernant plus de 2 000 prisonniers. Pour certains,
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261215-ukraine-russie-3-404-militaires-lib%C3%A9r%C3%A9s-dans-le-plus-grand-%C3%A9change-de-prisonniers
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html
-
-5. G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets en clôture du sommet  [USA, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pa
-   - Le Monde - International : https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html
-   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi
-
-6. Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027  [Europe, Économie]  (2 source(s) : Le Monde - International (A), Le Monde - Économie (A))
-   Résumé : Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pourra alors activer la fonctionnalité dans les pays comme la Fra
-   - Le Monde - International : https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html
-   - Le Monde - Économie : https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html
-
-7. La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua  [USA, Iran]  (2 source(s) : Euronews FR (B), RFI (A))
-   Résumé : Le président colombien a annoncé lundi 14 décembre la rupture des relations diplomatiques avec Cuba et le Nicaragua, les qualifiant de « régimes autoritaires ». Abelardo de la Espriella a donné 24 heures au personnel diplomatique des deux pays pour partir.
-   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261215-la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua
-   - Euronews FR : https://fr.euronews.com/2026/12/15/la-colombie-rompt-ses-liens-diplomatiques-avec-cuba-et-le-nicaragua
-
-8. Présence du RN à l'hommage national à Ginette Kolinka: "Indécence"  [Europe]  (2 source(s) : France 24 (A), RFI (A))
-   Résumé : A la une de la presse, ce mercredi 16 décembre, la première déclaration de politique générale, hier, en Allemagne, du ministre-président d’extrême-droite de Saxe-Anhalt. La polémique, en France, autour de la présence, demain, du RN à l’hommage national à Ginette Kolinka, qui avai
-   - France 24 : https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence
-   - RFI : https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille
