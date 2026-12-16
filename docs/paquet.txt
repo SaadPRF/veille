@@ -1,43 +1,46 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 15/12/2026 12:02 (heure du Maroc)
+Paquet du 16/12/2026 05:58 (heure du Maroc)
 
-1. Le Maroc nomme pour la première fois une ambassadrice en Israël  [Maroc, USA, Israël]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
-   Résumé : Après l’investiture de Gadi Eisenkot, premier chef de gouvernement israélien d’origine marocaine, les deux pays souhaitent poursuivre le renforcement de leurs liens. Lundi 14 décembre, le roi Mohammed VI a désigné une diplomate de carrière, Zineb Bentahila, pour prendre la tête d
+1. De Rabat à Washington, l'ascension discrète de Zineb Bentahila, première ambassadrice du Maroc en Israël  [Maroc, USA, Israël]  (2 source(s) : Le Monde - International (A), TelQuel (B))
+   Résumé : Nommée le 14 décembre, Zineb Bentahila devient la première ambassadrice du Maroc en Israël. Bourreau de travail, fine plume et négociatrice coriace sous des dehors discrets : portrait de la diplomate de 45 ans qui, jusque-là, faisait tourner l’ambassade du Maroc à Washington. Pen
+   - TelQuel : https://telquel.ma/2026/12/15/de-rabat-a-washington-lascension-discrete-de-zineb-bentahila-premiere-ambassadrice-du-maroc-en-israel_2022998
    - Le Monde - International : https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html
-   - RFI : https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl
-   - France 24 : https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re
 
-2. Au G20, les images du face-à-face entre Vladimir Poutine et les Européens  [USA, Économie, Géopolitique]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+2. Au G20, les images du face-à-face entre Vladimir Poutine et les Européens  [USA, Économie, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
    Résumé : Les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a accusé ses voisins d’être responsables de la guerre en Ukraine. Mais Vladimir Poutine avait éteint son écran dès la fin de 
    - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html
    - RFI : https://www.rfi.fr/fr/monde/20261215-au-g20-de-miami-g20-de-miami-les-europ%C3%A9ens-font-front-face-%C3%A0-vladimir-poutine
-   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump
 
-3. Morocco appoints first ambassador to Israel to deepen ties  [Maroc, Israël, Géopolitique]  (2 source(s) : Al-Monitor (B), The Guardian - World (A))
-   Résumé : Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another st
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/morocco-appoints-first-ambassador-israel-what-know
+3. US Border Patrol agent charged with murder of Alex Pretti  [USA]  (3 source(s) : Al Jazeera (B), BBC - USA (A), CNBC (B))
+   Résumé : The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss
+   - CNBC : https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html
+   - BBC - USA : https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss
 
-4. La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua  [USA, Iran]  (2 source(s) : Euronews FR (B), RFI (A))
+4. Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre  [Europe, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
+   Résumé : La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un nouveau transfert prévu mercredi concernant plus de 2 000 prisonniers. Pour certains,
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261215-ukraine-russie-3-404-militaires-lib%C3%A9r%C3%A9s-dans-le-plus-grand-%C3%A9change-de-prisonniers
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html
+
+5. G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets en clôture du sommet  [USA, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
+   Résumé : Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pa
+   - Le Monde - International : https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html
+   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi
+
+6. Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027  [Europe, Économie]  (2 source(s) : Le Monde - International (A), Le Monde - Économie (A))
+   Résumé : Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pourra alors activer la fonctionnalité dans les pays comme la Fra
+   - Le Monde - International : https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html
+   - Le Monde - Économie : https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html
+
+7. La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua  [USA, Iran]  (2 source(s) : Euronews FR (B), RFI (A))
    Résumé : Le président colombien a annoncé lundi 14 décembre la rupture des relations diplomatiques avec Cuba et le Nicaragua, les qualifiant de « régimes autoritaires ». Abelardo de la Espriella a donné 24 heures au personnel diplomatique des deux pays pour partir.
    - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261215-la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua
    - Euronews FR : https://fr.euronews.com/2026/12/15/la-colombie-rompt-ses-liens-diplomatiques-avec-cuba-et-le-nicaragua
 
-5. Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats  [USA, Géopolitique]  (2 source(s) : BBC - World (A), NYT - Politics (A))
-   Résumé : The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.
-   - NYT - Politics : https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
-   - BBC - World : https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss
-
-6. BP agrees $3.6bn deal to exit North Sea after 60 years  [Iran, Économie, Géopolitique]  (2 source(s) : BBC - Business (A), CNBC (B))
-   Résumé : The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.
-   - BBC - Business : https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss
-   - CNBC : https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html
-
-7. 'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation  [USA, Israël, Iran, Golfe] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Middle East Eye (C))
-   Résumé : 'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation Submitted by Sean Mathews on Mon, 12/14/2026 - 20:04 Saudi Arabia has received few assurances of additional help against the Houthis from the Trump administration Saudi Defence Ministe
-   - Middle East Eye : https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation
-
-8. L’UE impose des sanctions à l’Iran en réponse aux cyberattaques ayant visé des réfrigérateurs en France  [Europe, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Le Monde - International (A))
-   Résumé : L’Union européenne a annoncé lundi avoir imposé des sanctions à trois individus et une entité en Iran. Le ministre des affaires étrangères, Jean-Noël Barrot, s’est félicité de ces sanctions, décidées moins de deux mois après ces attaques.
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/14/l-ue-impose-des-sanctions-a-l-iran-en-reponse-aux-cyberattaques-ayant-vise-des-refrigerateurs-en-france_6821568_3210.html
+8. Présence du RN à l'hommage national à Ginette Kolinka: "Indécence"  [Europe]  (2 source(s) : France 24 (A), RFI (A))
+   Résumé : A la une de la presse, ce mercredi 16 décembre, la première déclaration de politique générale, hier, en Allemagne, du ministre-président d’extrême-droite de Saxe-Anhalt. La polémique, en France, autour de la présence, demain, du RN à l’hommage national à Ginette Kolinka, qui avai
+   - France 24 : https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence
+   - RFI : https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille
