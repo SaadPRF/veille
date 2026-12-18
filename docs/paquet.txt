@@ -1,44 +1,44 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 18/12/2026 17:43 (heure du Maroc)
+Paquet du 18/12/2026 22:01 (heure du Maroc)
 
-1. Trump's Board of Peace and Egypt sign deal to train Gaza police force  [USA, Israël, Géopolitique]  (4 source(s) : Al-Monitor (B), BBC - World (A), Middle East Eye (C), The Guardian - World (A))
-   Résumé : Trump's Board of Peace and Egypt sign deal to train Gaza police force Submitted by MEE staff on Fri, 12/18/2026 - 09:28 Thousands of Palestinian police recruits are awaiting approval from new prime minister, Gadi Eisenkot, to leave Gaza for training in Egypt and return, Israeli m
-   - Middle East Eye : https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force
-   - BBC - World : https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump
+1. Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027  [Europe, Israël]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : La Finul pourra continuer à assister l’armée libanaise pour le déminage, soutenir la marine libanaise, informer le Conseil de sécurité sur « les événements majeurs au sud du fleuve Litani », et maintenir des contacts entre les armées libanaise et israélienne pour sécuriser ses dé
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027
+   - France 24 : https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france
 
-2. New Epstein files bill becomes law after US Congress overrides Trump veto  [USA]  (4 source(s) : Al Jazeera (B), BBC - USA (A), BBC - World (A), NYT - Politics (A))
-   Résumé : The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.
+2. Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin  [USA]  (3 source(s) : Al Jazeera (B), BBC - World (A), NYT - Politics (A))
+   Résumé : The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.
+   - NYT - Politics : https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
    - BBC - World : https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
    - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html
 
-3. Affaire Epstein : un revers cinglant pour Donald Trump qui voit son veto s'annuler  [USA]  (4 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A), RFI (A))
-   Résumé : Le Congrès américain a formellement voté jeudi 17 décembre pour contourner le veto de Donald Trump sur une loi exigeant plus de transparence dans l'affaire Epstein, infligeant un camouflet cinglant au président américain. Après le vote à la quasi-unanimité du Sénat et des députés
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261218-affaire-epstein-un-revers-cinglant-pour-donald-trump
-   - Hespress FR : https://fr.hespress.com/500896-affaire-epstein-le-congres-contourne-le-veto-de-trump.html
-   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat
-
-4. Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains  [USA, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
+3. Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains  [USA, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
    Résumé : Ce proche de Donald Trump est sur la sellette depuis que son administration a tardé à placer Megaspeed sur la liste rouge des entreprises étrangères. La société est soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Chine, impliquant la maîtresse 
    - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html
    - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261217-nvidia-le-secr%C3%A9taire-au-commerce-howard-lutnick-renvoie-les-responsabilit%C3%A9s-%C3%A0-d-autres-les-s%C3%A9nateurs-furieux
 
-5. Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral  [Algérie/Espagne, USA, Golfe] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+4. Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral  [Algérie/Espagne, USA, Golfe] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
    Résumé : Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare fou
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral
 
-6. Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain  [Israël, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : RFI (A))
-   Résumé : Le produit intérieur brut de l'Iran a baissé de près de 11 % en six mois, entre mars et septembre dernier, c'est-à-dire depuis la guerre lancée par Israël et les États-Unis. Le blocus américain sur le pétrole et le gaz, l'inflation et les pénuries d'énergie pèsent sur la populati
-   - RFI : https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain
+5. 3 Are Injured on a Ride at Irn-Bru Carnival in Scotland  [Golfe]  (2 source(s) : NYT - World (A), The Guardian - World (A))
+   Résumé : Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and 21-year-old woman are also i
+   - NYT - World : https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
+   - The Guardian - World : https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride
+
+6. Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention  [Europe]  (2 source(s) : France 24 (A), The Guardian - World (A))
+   Résumé : Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly interveni
+   - The Guardian - World : https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention
+   - France 24 : https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261218-royaume-uni-le-plan-d-andy-burnham-sur-le-grill
 
 7. Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »  [Europe]  (2 source(s) : Le Monde - International (A), RFI (A))
    Résumé : Le Canada a refusé d'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l'attentat antisémite de la rue Copernic en 1980. L’information communiquée vendredi 18 décembre par le parquet antiterroriste français a suscité l'indignation des victimes fran
    - Le Monde - International : https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html
    - RFI : https://www.rfi.fr/fr/france/20261218-attentat-antis%C3%A9mite-de-la-rue-copernic-en-1980-le-canada-refuse-d-extrader-le-coupable-vers-la-france
 
-8. Royaume-Uni : le plan d'Andy Burnham sur le grill  [Europe]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : Le premier ministre britannique a présenté jeudi son programme décennal pour « redresser la Grande-Bretagne », qui passerait aussi bien par une suppression de la Chambre des lords que par des investissements publics massifs. Mais la faisabilité de son plan, dans un contexte écono
-   - France 24 : https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261218-royaume-uni-le-plan-d-andy-burnham-sur-le-grill
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html
+8. Trump's Board of Peace and Egypt sign deal to train Gaza police force  [USA, Israël]  (2 source(s) : BBC - World (A), Middle East Eye (C))
+   Résumé : Trump's Board of Peace and Egypt sign deal to train Gaza police force Submitted by MEE staff on Fri, 12/18/2026 - 09:28 Thousands of Palestinian police recruits are awaiting approval from new prime minister, Gadi Eisenkot, to leave Gaza for training in Egypt and return, Israeli m
+   - Middle East Eye : https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force
+   - BBC - World : https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss
