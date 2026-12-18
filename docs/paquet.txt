@@ -1,44 +1,44 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 17/12/2026 19:45 (heure du Maroc)
+Paquet du 18/12/2026 00:38 (heure du Maroc)
 
-1. Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »  [Europe, Économie]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - Politique (A), RFI (A))
+1. New Epstein files bill becomes law after US Congress overrides Trump veto  [USA]  (4 source(s) : Al Jazeera (B), BBC - USA (A), BBC - World (A), NYT - Politics (A))
+   Résumé : President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.
+   - BBC - World : https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss
+   - NYT - Politics : https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html
+
+2. Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »  [Europe, Économie]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - Politique (A), RFI (A))
    Résumé : François Bayrou a été à nouveau relaxé jeudi 17 décembre dans le dossier des assistants d'eurodéputés du MoDem par la cour d'appel de Paris, qui a constaté « l'absence de preuve suffisante pour asseoir (sa) culpabilité », près de dix ans après les premiers soupçons de détournemen
    - Le Monde - Politique : https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html
    - Euronews FR : https://fr.euronews.com/2026/12/17/affaire-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel
    - RFI : https://www.rfi.fr/fr/france/20261217-france-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel-dans-l-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-du-modem
 
-2. L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE  [Europe, Économie]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
-   Résumé : Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au directoire de la BCE de la Française Laure
-   - Le Monde - International : https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html
-   - France 24 : https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce
-   - RFI : https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce
-
-3. Why did Donald Trump veto the Epstein files transparency bill?  [USA]  (3 source(s) : Al Jazeera (B), BBC - World (A), NYT - Politics (A))
-   Résumé : President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss
-   - NYT - Politics : https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
+3. Egypt signs agreement with Board of Peace, Gaza body for police training  [USA, Israël, Géopolitique]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - World (A))
+   Résumé : Dec 17 (Reuters) - US President Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza have signed an agreement with Egypt to train recruits for a new civilian police force in the Palestinian enclave, the board said on Thursday. The NCAG
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-agreement-egypt-train-new-gaza-police-force
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-egypt-deal-train-new-gaza-police-force
 
 4. European Central Bank Raises Rates for Third Time This Year  [Europe, Israël, Iran, Économie, Géopolitique]  (2 source(s) : Middle East Eye (C), NYT - Europe (A))
    Résumé : European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation The European Central Bank (ECB) has raised interest rates as the economic fallout from the Israeli-US war on Iran continues to drive up energy prices and fuel inflation across the eurozone. The 
    - NYT - Europe : https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
    - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/european-central-bank-raises-interest-rates-israeli-us-war-iran-fuels
 
-5. Analysis-Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm  [USA, Israël, Iran, Golfe, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
+5. Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition  [USA]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédu
+   - France 24 : https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition
+   - Le Monde - International : https://www.lemonde.fr/afrique/article/2026/12/17/en-cote-d-ivoire-tidjane-thiam-perd-la-presidence-du-principal-parti-d-opposition_6822600_3212.html
+   - RFI : https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda
+
+6. Analysis-Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm  [USA, Israël, Iran, Golfe, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
    Résumé : By Samia Nakhoul BEIRUT, Dec 17 (Reuters) - President Donald Trump is using a coveted nuclear agreement to pressure Saudi Arabia into recognising Israel, hoping to secure a historic diplomatic triumph that eluded him in his war on Iran, analysts say. But withholding the nuclear d
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/analysis-trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds
 
-6. France: Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère  [Europe, USA]  (2 source(s) : France 24 (A), RFI (A))
+7. France: Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère  [Europe, USA]  (2 source(s) : France 24 (A), RFI (A))
    Résumé : La Russe Xenia Fedorova, ancienne chroniqueuse pro-Kremlin de la chaîne CNews, est visée par une enquête préliminaire pour ne pas s'être inscrite au répertoire de l'influence étrangère, a indiqué jeudi 17 décembre le parquet de Paris, confirmant une information du journal Le Mond
    - RFI : https://www.rfi.fr/fr/europe/20261217-france-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re
    - France 24 : https://www.france24.com/fr/france/20261217-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re
-
-7. Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers  [Israël]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - World (A))
-   Résumé : By Gopal Sharma KATHMANDU, Dec 17 (Reuters) - Nepal called for an investigation into the deaths of four of its nationals serving as UNpeacekeepers in southern Syria who werekilled when a shell fired by the Israeli military struck a United Nations facility on Wednesday. The peacek
-   - NYT - World : https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss
 
 8. Sara Duterte ousted as Philippines vice-president and banned from politics  [Géopolitique]  (3 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A))
    Résumé : Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.
