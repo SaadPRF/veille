@@ -2,31 +2,31 @@ KO | niveau A | DW (FR) | https://rss.dw.com/rdf/rss-fr-all | aucun article (adr
 KO | niveau B | Médias24 | https://medias24.com/feed/ | aucun article (adresse fausse ou flux vide)
 KO | niveau B | Times of Israel | https://www.timesofisrael.com/feed/ | aucun article (adresse fausse ou flux vide)
 KO | niveau C | Arab News | https://www.arabnews.com/rss.xml | aucun article (adresse fausse ou flux vide)
-OK | niveau A | BBC - Afrique | 5 article(s) récents | dernier : 18/12 19:50 UTC
-OK | niveau A | BBC - Business | 13 article(s) récents | dernier : 18/12 21:26 UTC
-OK | niveau A | BBC - Europe | 5 article(s) récents | dernier : 18/12 21:45 UTC
-OK | niveau A | BBC - Moyen-Orient | 2 article(s) récents | dernier : 18/12 19:57 UTC
-OK | niveau A | BBC - USA | 13 article(s) récents | dernier : 18/12 21:40 UTC
-OK | niveau A | BBC - World | 18 article(s) récents | dernier : 18/12 21:45 UTC
+OK | niveau A | BBC - Afrique | 5 article(s) récents | dernier : 19/12 00:28 UTC
+OK | niveau A | BBC - Business | 8 article(s) récents | dernier : 18/12 23:01 UTC
+OK | niveau A | BBC - Europe | 3 article(s) récents | dernier : 19/12 05:13 UTC
+OK | niveau A | BBC - Moyen-Orient | 1 article(s) récents | dernier : 18/12 19:57 UTC
+OK | niveau A | BBC - USA | 11 article(s) récents | dernier : 19/12 00:33 UTC
+OK | niveau A | BBC - World | 18 article(s) récents | dernier : 19/12 05:13 UTC
 OK | niveau A | BCE (communiqués) | 2 article(s) récents | dernier : 18/12 14:00 UTC
-OK | niveau A | France 24 | 24 article(s) récents | dernier : 18/12 21:30 UTC
-OK | niveau A | Le Monde - International | 20 article(s) récents | dernier : 18/12 21:55 UTC
-OK | niveau A | Le Monde - Politique | 20 article(s) récents | dernier : 18/12 20:48 UTC
-OK | niveau A | Le Monde - Économie | 18 article(s) récents | dernier : 18/12 18:52 UTC
-OK | niveau A | NYT - Economy | 2 article(s) récents | dernier : 18/12 02:34 UTC
-OK | niveau A | NYT - Europe | 10 article(s) récents | dernier : 18/12 21:07 UTC
-OK | niveau A | NYT - Moyen-Orient | 4 article(s) récents | dernier : 18/12 10:27 UTC
-OK | niveau A | NYT - Politics | 17 article(s) récents | dernier : 18/12 21:37 UTC
-OK | niveau A | NYT - World | 23 article(s) récents | dernier : 18/12 21:33 UTC
+OK | niveau A | France 24 | 24 article(s) récents | dernier : 18/12 23:56 UTC
+OK | niveau A | Le Monde - International | 20 article(s) récents | dernier : 19/12 05:00 UTC
+OK | niveau A | Le Monde - Politique | 20 article(s) récents | dernier : 19/12 05:00 UTC
+OK | niveau A | Le Monde - Économie | 16 article(s) récents | dernier : 19/12 05:00 UTC
+OK | niveau A | NYT - Economy | 1 article(s) récents | dernier : 18/12 23:48 UTC
+OK | niveau A | NYT - Europe | 12 article(s) récents | dernier : 19/12 05:01 UTC
+OK | niveau A | NYT - Moyen-Orient | 4 article(s) récents | dernier : 19/12 05:13 UTC
+OK | niveau A | NYT - Politics | 16 article(s) récents | dernier : 19/12 04:05 UTC
+OK | niveau A | NYT - World | 21 article(s) récents | dernier : 19/12 05:01 UTC
 OK | niveau A | ONU Info (FR) | 0 article(s) récents | dernier : 17/12 12:00 UTC
-OK | niveau A | RFI | 23 article(s) récents | dernier : 18/12 20:32 UTC
+OK | niveau A | RFI | 23 article(s) récents | dernier : 18/12 23:41 UTC
 OK | niveau A | Réserve fédérale (communiqués) | 0 article(s) récents | dernier : 17/12 20:30 UTC
-OK | niveau A | The Guardian - Business | 4 article(s) récents | dernier : 18/12 11:00 UTC
-OK | niveau A | The Guardian - World | 29 article(s) récents | dernier : 18/12 20:55 UTC
-OK | niveau B | Al Jazeera | 25 article(s) récents | dernier : 18/12 21:29 UTC
-OK | niveau B | Al-Monitor | 20 article(s) récents | dernier : 18/12 21:30 UTC
-OK | niveau B | CNBC | 30 article(s) récents | dernier : 18/12 21:54 UTC
+OK | niveau A | The Guardian - Business | 2 article(s) récents | dernier : 18/12 11:00 UTC
+OK | niveau A | The Guardian - World | 28 article(s) récents | dernier : 19/12 05:00 UTC
+OK | niveau B | Al Jazeera | 25 article(s) récents | dernier : 19/12 04:57 UTC
+OK | niveau B | Al-Monitor | 20 article(s) récents | dernier : 19/12 02:46 UTC
+OK | niveau B | CNBC | 29 article(s) récents | dernier : 19/12 04:28 UTC
 OK | niveau B | Euronews FR | 40 article(s) récents | dernier : 18/12 19:54 UTC
-OK | niveau B | Hespress FR | 10 article(s) récents | dernier : 18/12 20:49 UTC
-OK | niveau B | TelQuel | 35 article(s) récents | dernier : 18/12 18:30 UTC
-OK | niveau C | Middle East Eye | 20 article(s) récents | dernier : 18/12 21:10 UTC
+OK | niveau B | Hespress FR | 10 article(s) récents | dernier : 19/12 04:22 UTC
+OK | niveau B | TelQuel | 29 article(s) récents | dernier : 18/12 18:30 UTC
+OK | niveau C | Middle East Eye | 20 article(s) récents | dernier : 19/12 05:11 UTC
