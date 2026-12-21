@@ -2,31 +2,31 @@ KO | niveau A | DW (FR) | https://rss.dw.com/rdf/rss-fr-all | aucun article (adr
 KO | niveau B | Médias24 | https://medias24.com/feed/ | aucun article (adresse fausse ou flux vide)
 KO | niveau B | Times of Israel | https://www.timesofisrael.com/feed/ | aucun article (adresse fausse ou flux vide)
 KO | niveau C | Arab News | https://www.arabnews.com/rss.xml | aucun article (adresse fausse ou flux vide)
-OK | niveau A | BBC - Afrique | 1 article(s) récents | dernier : 20/12 01:15 UTC
+OK | niveau A | BBC - Afrique | 3 article(s) récents | dernier : 20/12 14:42 UTC
 OK | niveau A | BBC - Business | 4 article(s) récents | dernier : 20/12 09:37 UTC
-OK | niveau A | BBC - Europe | 1 article(s) récents | dernier : 20/12 15:50 UTC
+OK | niveau A | BBC - Europe | 1 article(s) récents | dernier : 20/12 22:19 UTC
 OK | niveau A | BBC - Moyen-Orient | 2 article(s) récents | dernier : 20/12 17:57 UTC
 OK | niveau A | BBC - USA | 3 article(s) récents | dernier : 20/12 18:20 UTC
-OK | niveau A | BBC - World | 15 article(s) récents | dernier : 20/12 17:57 UTC
+OK | niveau A | BBC - World | 13 article(s) récents | dernier : 20/12 22:19 UTC
 OK | niveau A | BCE (communiqués) | 0 article(s) récents | dernier : 18/12 14:00 UTC
-OK | niveau A | France 24 | 24 article(s) récents | dernier : 20/12 18:42 UTC
-OK | niveau A | Le Monde - International | 20 article(s) récents | dernier : 20/12 18:34 UTC
-OK | niveau A | Le Monde - Politique | 20 article(s) récents | dernier : 20/12 17:30 UTC
+OK | niveau A | France 24 | 24 article(s) récents | dernier : 20/12 22:22 UTC
+OK | niveau A | Le Monde - International | 20 article(s) récents | dernier : 20/12 21:05 UTC
+OK | niveau A | Le Monde - Politique | 20 article(s) récents | dernier : 20/12 21:05 UTC
 OK | niveau A | Le Monde - Économie | 9 article(s) récents | dernier : 20/12 17:30 UTC
 OK | niveau A | NYT - Economy | 0 article(s) récents | dernier : 18/12 23:48 UTC
-OK | niveau A | NYT - Europe | 6 article(s) récents | dernier : 20/12 18:45 UTC
-OK | niveau A | NYT - Moyen-Orient | 3 article(s) récents | dernier : 20/12 17:45 UTC
-OK | niveau A | NYT - Politics | 14 article(s) récents | dernier : 20/12 19:00 UTC
-OK | niveau A | NYT - World | 13 article(s) récents | dernier : 20/12 18:45 UTC
+OK | niveau A | NYT - Europe | 4 article(s) récents | dernier : 20/12 18:45 UTC
+OK | niveau A | NYT - Moyen-Orient | 4 article(s) récents | dernier : 20/12 23:39 UTC
+OK | niveau A | NYT - Politics | 15 article(s) récents | dernier : 20/12 22:50 UTC
+OK | niveau A | NYT - World | 13 article(s) récents | dernier : 20/12 23:39 UTC
 OK | niveau A | ONU Info (FR) | 0 article(s) récents | dernier : 18/12 12:00 UTC
-OK | niveau A | RFI | 23 article(s) récents | dernier : 20/12 19:08 UTC
+OK | niveau A | RFI | 23 article(s) récents | dernier : 20/12 23:50 UTC
 OK | niveau A | Réserve fédérale (communiqués) | 0 article(s) récents | dernier : 17/12 20:30 UTC
 OK | niveau A | The Guardian - Business | 1 article(s) récents | dernier : 20/12 14:00 UTC
-OK | niveau A | The Guardian - World | 17 article(s) récents | dernier : 20/12 18:13 UTC
-OK | niveau B | Al Jazeera | 25 article(s) récents | dernier : 20/12 18:37 UTC
-OK | niveau B | Al-Monitor | 10 article(s) récents | dernier : 20/12 16:30 UTC
-OK | niveau B | CNBC | 14 article(s) récents | dernier : 20/12 19:06 UTC
-OK | niveau B | Euronews FR | 30 article(s) récents | dernier : 20/12 18:50 UTC
-OK | niveau B | Hespress FR | 10 article(s) récents | dernier : 20/12 19:07 UTC
+OK | niveau A | The Guardian - World | 18 article(s) récents | dernier : 21/12 00:19 UTC
+OK | niveau B | Al Jazeera | 25 article(s) récents | dernier : 21/12 00:10 UTC
+OK | niveau B | Al-Monitor | 5 article(s) récents | dernier : 20/12 16:30 UTC
+OK | niveau B | CNBC | 16 article(s) récents | dernier : 20/12 23:45 UTC
+OK | niveau B | Euronews FR | 29 article(s) récents | dernier : 20/12 18:50 UTC
+OK | niveau B | Hespress FR | 10 article(s) récents | dernier : 21/12 00:10 UTC
 OK | niveau B | TelQuel | 0 article(s) récents | dernier : 18/12 18:30 UTC
-OK | niveau C | Middle East Eye | 20 article(s) récents | dernier : 20/12 16:19 UTC
+OK | niveau C | Middle East Eye | 20 article(s) récents | dernier : 20/12 22:39 UTC

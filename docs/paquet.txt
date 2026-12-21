@@ -1,10 +1,12 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 20/12/2026 19:21 (heure du Maroc)
+Paquet du 21/12/2026 00:24 (heure du Maroc)
 
-1. Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël  [Europe, USA, Israël, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : France 24 (A))
-   Résumé : Au sommaire de l'émissionio : Donald Trump offre une tribune à Vladimir Poutine au G20 tandis que Zelensky, qui n'était pas invité, rejoint les Européens à Bruxelles ; en France, le Rassemblement National s'invite de force à l'hommage rendu à Ginette Kolinka, malgré l'opposition 
-   - France 24 : https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl
+1. Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul  [Europe, Israël]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Le président français Emmanuel Macron est attendu ce lundi 21 décembre 2026 au Liban, où il doit se rendre auprès des soldats français de la Force intérimaire des nations unies (Finul). Un déplacement qui intervient à quelques semaines de la fin du mandat des Casques bleus au Lib
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul
+   - Le Monde - International : https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html
+   - France 24 : https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus
 
 2. Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité  [Israël]  (3 source(s) : Hespress FR (B), Le Monde - International (A), RFI (A))
    Résumé : À Tel-Aviv samedi 19 décembre, des milliers de partisans de Benyamin Netanyahu ont manifesté contre le gouvernement du nouveau Premier ministre, Gadi Eisenkot, investi il y a dix jours à peine. Bilan de la police : 45 interpellations et 43 policiers blessés. Ce dimanche, en conse
@@ -33,14 +35,14 @@ Paquet du 20/12/2026 19:21 (heure du Maroc)
    - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html
    - France 24 : https://www.france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth
 
-7. Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque  [Géopolitique]  (3 source(s) : Euronews FR (B), France 24 (A), RFI (A))
-   Résumé : L'Ukraine a déclaré, dimanche, vouloir voir le pont de Crimée finir "au fond de la mer Noire" après une nouvelle "attaque massive" contre cet ouvrage reliant la péninsule annexée à la Russie. Dans la région de Donetsk, alors que les combats se poursuivent, le maire de Sloviansk a
-   - RFI : https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque
-   - France 24 : https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e
-   - Euronews FR : https://fr.euronews.com/2026/12/20/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee
+7. Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes  [Iran]  (3 source(s) : BBC - World (A), Middle East Eye (C), NYT - World (A))
+   Résumé : Iran bans sale of GTA 6 over violence and nudity, gaming regulator says Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto (GTA VI) over content including violence and nudity, the country's gaming regulator said. "Gi
+   - NYT - World : https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says
 
-8. Israel PM vows no 'surrender' after violent anti-government protests  [Israël]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - World (A))
-   Résumé : Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would "not surrender" after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, whe
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests
-   - BBC - World : https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss
+8. Thaïlande: 122 migrants découverts sur une île inhabitée, une enquête ouverte pour traite d'êtres humains  [Autre]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : La police thaïlandaise a retrouvé dimanche 20 décembre 122 migrants originaires du Bangladesh et de Birmanie, dont des Rohingyas, sur une île inhabitée au large de la province de Krabi. Deux jours plus tôt, elle avait découvert sur une autre île un campement où plus de 170 person
+   - RFI : https://www.rfi.fr/fr/asie-pacifique/20261220-tha%C3%AFlande-122-migrants-d%C3%A9couverts-sur-une-%C3%AEle-inhabit%C3%A9e-une-enqu%C3%AAte-ouverte-pour-traite-d-%C3%AAtres-humains
+   - France 24 : https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html
