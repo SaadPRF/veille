@@ -1,50 +1,45 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 21/12/2026 10:39 (heure du Maroc)
+Paquet du 21/12/2026 21:05 (heure du Maroc)
 
-1. Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut  [Israël, Iran, Géopolitique]  (3 source(s) : Al-Monitor (B), NYT - World (A), The Guardian - World (A))
-   Résumé : Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central B
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut
-
-2. Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul  [Europe, Israël]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
-   Résumé : Le président français Emmanuel Macron est attendu ce lundi 21 décembre 2026 au Liban, où il doit se rendre auprès des soldats français de la Force intérimaire des nations unies (Finul). Un déplacement qui intervient à quelques semaines de la fin du mandat des Casques bleus au Lib
-   - RFI : https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul
-   - Le Monde - International : https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html
-   - France 24 : https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus
-
-3. Le ministre français des Affaires étrangères Jean-Noël Barrot entre brièvement dans Gaza  [Israël, Géopolitique]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+1. Le ministre français des Affaires étrangères Jean-Noël Barrot entre brièvement dans Gaza  [Israël, Géopolitique]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
    Résumé : Le ministre français des Affaires étrangères, Jean-Noël Barrot, est brièvement entré lundi 21 décembre dans la bande de Gaza. Il s'agit de la première visite d'un chef de la diplomatie française dans le territoire palestinien depuis le début de la guerre, il y a trois ans. "Je vi
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261221-le-ministre-fran%C3%A7ais-des-affaires-%C3%A9trang%C3%A8res-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza
    - RFI : https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre
    - Le Monde - International : https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html
 
-4. China Confirms 3 MERS Cases, Its First in More than a Decade  [Golfe, Géopolitique]  (3 source(s) : Al Jazeera (B), NYT - World (A), The Guardian - World (A))
+2. China Confirms 3 MERS Cases, Its First in More than a Decade  [Golfe, Géopolitique]  (3 source(s) : Al Jazeera (B), NYT - World (A), The Guardian - World (A))
    Résumé : Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in U
    - NYT - World : https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html
    - Al Jazeera : https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death
 
-5. Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth  [Israël, Iran]  (2 source(s) : France 24 (A), RFI (A))
+3. Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul  [Europe, Israël]  (2 source(s) : Le Monde - International (A), RFI (A))
+   Résumé : Le président français Emmanuel Macron s'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l'occasion du traditionnel repas de Noël auprès des forces armées en opérations extérieures. Il a annoncé
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul
+
+4. Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth  [Israël, Iran]  (2 source(s) : France 24 (A), RFI (A))
    Résumé : Le Hezbollah a mobilisé près de 200 000 partisans dimanche 20 décembre à Beyrouth pour dénoncer le projet de désarmement du mouvement chiite pro-iranien. Une démonstration de force suivie par la mort d'un homme, tué par balle alors qu'il rentrait du rassemblement. Le Premier mini
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth
    - RFI : https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-rassemble-150-000-personnes-dans-une-d%C3%A9monstration-de-force
 
-6. France : deux jeunes hommes de 17 et 18 ans mis en examen pour un projet d'attentat  [Europe]  (3 source(s) : Euronews FR (B), Le Monde - Politique (A), RFI (A))
-   Résumé : Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoumise. Selon le ministre de l'Intérieur, q
-   - Euronews FR : https://fr.euronews.com/2026/12/20/france-deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-dattentat
-   - RFI : https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi
-   - Le Monde - Politique : https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html
+5. Groenland: «préparé à tous les scénarios», le Premier ministre a anticipé son éventuelle capture par les États-Unis  [USA, Économie, Géopolitique]  (2 source(s) : Euronews FR (B), RFI (A))
+   Résumé : Dans une interview accordée à la télévision publique danoise, et diffusée ce lundi 21 décembre 2026, le Premier ministre du Groenland, Jens-Frederik Nielsen, est revenu sur les inquiétudes suscitées par les convoitises de Donald Trump sur l'île. Le gouvernement dit avoir anticipé
+   - RFI : https://www.rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis
+   - Euronews FR : https://fr.euronews.com/2026/12/21/le-premier-ministre-du-groenland-setait-prepare-a-une-possible-capture-par-les-etats-unis
 
-7. En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays  [Europe, Israël]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : En visite en Israël, le ministre français des Affaires étrangères Jean-Noël Barrot a rencontré Yaïr Lapid dans un contexte de relations dégradées entre Paris et le gouvernement israélien précédent. La France espère profiter de la nouvelle séquence politique pour rétablir un dialo
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france
+6. Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails  [USA, Iran, Économie, Géopolitique]  (2 source(s) : Al Jazeera (B), Middle East Eye (C))
+   Résumé : Trump says Democrats gave Iran 'Hope Certificate' In a series of posts on Truth Social on Monday, US President Donald Trump criticised Democrats for blocking the annual National Defense Authorization Act (NDAA). "Iran is losing badly and desperate to surrender, or make a deal, an
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate
 
-8. Thaïlande: 122 migrants découverts sur une île inhabitée, une enquête ouverte pour traite d'êtres humains  [Autre]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
-   Résumé : La police thaïlandaise a retrouvé dimanche 20 décembre 122 migrants originaires du Bangladesh et de Birmanie, dont des Rohingyas, sur une île inhabitée au large de la province de Krabi. Deux jours plus tôt, elle avait découvert sur une autre île un campement où plus de 170 person
-   - RFI : https://www.rfi.fr/fr/asie-pacifique/20261220-tha%C3%AFlande-122-migrants-d%C3%A9couverts-sur-une-%C3%AEle-inhabit%C3%A9e-une-enqu%C3%AAte-ouverte-pour-traite-d-%C3%AAtres-humains
-   - France 24 : https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html
+7. Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul  [Europe, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : France 24 (A))
+   Résumé : Emmanuel Macron est arrivé lundi 21 décembre au Liban pour célébrer Noël avec des Casques bleus français dont le mandat arrive à expiration, dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer.
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul
+
+8. France’s foreign minister briefly visits Gaza  [Europe, Israël, Géopolitique]  (2 source(s) : Al Jazeera (B), Al-Monitor (B))
+   Résumé : France's top diplomat Jean-Noël Barrot said he briefly entered Gaza on Monday to deliver aid, the first such visit by a foreign minister since the war, following the arrival of a new, more conciliatory government in Israel. The trip by Barrot comes as international concern grows 
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/frances-barrot-says-enters-gaza-briefly-first-foreign-minister-war
