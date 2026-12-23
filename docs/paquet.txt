@@ -1,47 +1,48 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 22/12/2026 19:22 (heure du Maroc)
+Paquet du 23/12/2026 01:26 (heure du Maroc)
 
-1. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda  [USA, Israël, Iran]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - World (A), Middle East Eye (C))
+1. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot  [USA, Israël, Iran, Golfe, Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), CNBC (B), The Guardian - World (A))
+   Résumé : US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanya
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss
+   - Al Jazeera : https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss
+
+2. New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda  [USA, Israël, Iran]  (3 source(s) : Al Jazeera (B), BBC - World (A), Middle East Eye (C))
    Résumé : Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping agenda Submitted by Mera Aladam on Tue, 12/22/2026 - 08:10 Israel's new prime minister is expected to seek an extension of $3.8bn in annual US military aid and discuss possible normalisation efforts with Riya
    - BBC - World : https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss
    - Middle East Eye : https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza
    - Al Jazeera : https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss
 
-2. Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq  [Israël, Iran]  (3 source(s) : Al-Monitor (B), NYT - World (A), The Guardian - World (A))
+3. Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq  [Israël, Iran]  (3 source(s) : Al-Monitor (B), NYT - World (A), The Guardian - World (A))
    Résumé : An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians an
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq
    - NYT - World : https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/drone-strike-iraq-kills-kataeb-hezbollah-commander-3-iranians
 
-3. Israel's Eisenkot lands in Florida for first meeting with Trump  [USA, Israël, Iran]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), CNBC (B))
-   Résumé : Former Israeli Prime Minister Benjamin Netanyahu claim that Gadi Eisenkot’s new government canceled his last-minute Iran strike order has sparked uproar as the new premier heads to the US.
-   - CNBC : https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/iran-syria-eisenkot-seeks-us-israel-reset-first-meeting-trump
-   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss
+4. US approves $12bn ballistic warning system for Saudi Arabia: What we know  [Iran, Golfe, Géopolitique]  (2 source(s) : Al Jazeera (B), BBC - World (A))
+   Résumé : President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss
+   - BBC - World : https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss
+   - Al Jazeera : https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss
 
-4. Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal  [Économie]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+5. Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal  [Économie]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
    Résumé : Le déblocage de l’aide dépendait de Dakar et du vote d’un budget pour l’année 2027, alors que le pays fait face à un fort endettement. Le Sénégal bénéficiera également de « 3 milliards de dollars d’appuis budgétaires » de ses différentes partenaires, selon le ministère de l’écono
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal
    - Le Monde - International : https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html
    - RFI : https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars
 
-5. Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais  [Europe, Israël]  (2 source(s) : France 24 (A), Le Monde - International (A))
+6. Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais  [Europe, Israël]  (2 source(s) : France 24 (A), Le Monde - International (A))
    Résumé : En déplacement dans le pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais
    - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html
 
-6. Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump  [USA, Iran]  (2 source(s) : France 24 (A), Le Monde - International (A))
+7. Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump  [USA, Iran]  (2 source(s) : France 24 (A), Le Monde - International (A))
    Résumé : Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, a atterri mardi 22 décembre en Floride, où il va rencontrer pour la première fois le président américain Donald Trump à Mar-a-Lago, avec l'Iran en tête de l'ordre du jour. Le décryptage de Bruno 
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump
    - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html
 
-7. Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun  [Europe, Israël]  (2 source(s) : France 24 (A), RFI (A))
+8. Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun  [Europe, Israël]  (2 source(s) : France 24 (A), RFI (A))
    Résumé : Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron s'est rendu à Baabda, où il s'est entretenu avec le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. Les précisions de notre correspon
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun
    - RFI : https://www.rfi.fr/fr/france/20261222-liban-emmanuel-macron-rencontre-%C3%A0-beyrouth-le-pr%C3%A9sident-joseph-aoun-pour-pr%C3%A9parer-l-apr%C3%A8s-finul
-
-8. Liban : Emmanuel Macron attendu à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah  [Europe, Israël]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l'après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. L
-   - Le Monde - International : https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html
-   - France 24 : https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump
