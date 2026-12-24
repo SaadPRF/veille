@@ -1,49 +1,50 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 24/12/2026 10:27 (heure du Maroc)
+Paquet du 24/12/2026 18:46 (heure du Maroc)
 
-1. Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment  [Autre]  (5 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A), ONU Info (FR) (A), RFI (A))
-   Résumé : Catherine Pollard a été nommée mercredi par l'Assemblée générale de l'ONU au poste de secrétaire générale par intérim, confirmant ainsi le choix du Conseil de sécurité, qui n'est pas parvenu à désigner de nouveau secrétaire général permanent. La diplomate guyanienne succédera du 
-   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html
-   - Hespress FR : https://fr.hespress.com/501651-catherine-pollard-nommee-secretaire-generale-par-interim-de-lonu.html
+1. Les États-Unis et la Chine prolongent la trêve commerciale jusqu'en juillet 2027  [USA, Géopolitique]  (5 source(s) : Euronews FR (B), France 24 (A), Hespress FR (B), Le Monde - International (A), RFI (A))
+   Résumé : Les États-Unis et la Chine vont prolonger jusqu’au 10 juillet prochain la trêve concernant les droits de douane qu’ils s’appliquent réciproquement, a annoncé mercredi sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économique
+   - Euronews FR : https://fr.euronews.com/2026/12/24/les-etats-unis-et-la-chine-prolongent-la-treve-commerciale-jusquen-juillet-2027
+   - Hespress FR : https://fr.hespress.com/501663-droits-de-douane-les-etats-unis-et-la-chine-prolongent-la-treve-jusqua-juillet-prochain.html
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html
 
-2. Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia  [USA, Économie, Géopolitique]  (3 source(s) : BBC - World (A), NYT - World (A), The Guardian - World (A))
-   Résumé : President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to b
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
-   - The Guardian - World : https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates
-   - BBC - World : https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss
-
-3. US-China trade truce extended by six months  [USA, Géopolitique]  (4 source(s) : Al Jazeera (B), BBC - World (A), CNBC (B), NYT - Economy (A))
+2. US-China trade truce extended by six months  [USA, Géopolitique]  (4 source(s) : Al Jazeera (B), BBC - World (A), CNBC (B), NYT - Economy (A))
    Résumé : The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.
    - BBC - World : https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss
    - Al Jazeera : https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss
    - NYT - Economy : https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html
 
-4. Droits de douane: les Etats-Unis et la Chine prolongent la trêve jusqu'à juillet prochain  [Géopolitique]  (4 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A), RFI (A))
-   Résumé : Les États-Unis et la Chine vont prolonger jusqu’au 10 juillet prochain la trêve concernant les droits de douane qu’ils s’appliquent réciproquement, a annoncé mercredi sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économique
-   - Hespress FR : https://fr.hespress.com/501663-droits-de-douane-les-etats-unis-et-la-chine-prolongent-la-treve-jusqua-juillet-prochain.html
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html
-   - France 24 : https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet
+3. Suicide Bombing Kills at Least 21 at Funeral in Pakistan  [Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), BBC - World (A), NYT - World (A))
+   Résumé : ISLAMABAD, Dec 24 (Reuters) - A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people on Thursday, police said, underscoring domestic security challenges. The explosion took place in the Khyber district of Khyber Pakhtunkhwa
+   - NYT - World : https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/bombing-funeral-northwest-pakistan-kills-least-19-police-say
 
-5. The complicated politics of Clint Eastwood  [Autre]  (4 source(s) : BBC - USA (A), BBC - World (A), France 24 (A), TelQuel (B))
-   Résumé : L’acteur et cinéaste américain Clint Eastwood, un grand d’Hollywood connu pour ses rôles de cow-boy taciturne, de flic brutal ou de vieillard faussement misanthrope, est mort mardi à l’âge de 96 ans, a annoncé une agente de la famille. C’est avec une immense tristesse que nous an
-   - BBC - World : https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss
-   - BBC - USA : https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-le-g%C3%A9ant-de-hollywood-est-mort-%C3%A0-96-ans
+4. Pakistan : 27 morts dans un attentat-suicide visant des funérailles  [Autre]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Un attentat-suicide jeudi 24 décembre pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.
+   - Euronews FR : https://fr.euronews.com/2026/12/24/un-kamikaze-fait-au-moins-27-morts-a-des-funerailles-dans-le-nord-ouest-du-pakistan
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html
+   - RFI : https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts
 
-6. Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique  [Europe]  (3 source(s) : Euronews FR (B), France 24 (A), RFI (A))
-   Résumé : En France, face aux réclamations politiques qui pointaient l'organisation du second tour de l'élection présidentielle au lendemain des défilés du 1er-Mai, l'État a donc tranché en faveur du déplacement des dates du scrutin. Le premier tour aura lieu le 11 avril et le second le 25
-   - RFI : https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e
-   - Euronews FR : https://fr.euronews.com/2026/12/23/les-dates-de-la-presidentielle-francaise-avancees-aux-11-et-25-avril-2027
+5. L'ONU nomme Catherine Pollard secrétaire générale par intérim pour deux mois  [Autre]  (4 source(s) : Euronews FR (B), Hespress FR (B), Le Monde - International (A), RFI (A))
+   Résumé : La diplomate guyanienne Catherine Pollard a été officiellement nommée secrétaire générale de l’ONU par intérim du 1er janvier au 28 février et a prêté serment mercredi. L’Assemblée générale a confirmé le choix par le Conseil de sécurité, ne parvenant pas à désigner un nouveau sec
+   - Euronews FR : https://fr.euronews.com/2026/12/24/lonu-nomme-catherine-pollard-secretaire-generale-par-interim-pour-deux-mois
+   - Le Monde - International : https://www.lemonde.fr/international/video/2026/12/24/en-images-la-nouvelle-secretaire-generale-de-l-onu-par-interim-la-diplomate-guyanienne-catherine-pollard_6825080_3210.html
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html
 
-7. Trump says Eisenkot is 'like Netanyahu' on Iran  [USA, Israël, Iran]  (2 source(s) : Middle East Eye (C), The Guardian - World (A))
-   Résumé : Trump says Eisenkot is 'like Netanyahu' on Iran US President Donald Trump told Israel's Channel 12 on Wednesday that Israeli Prime Minister Gadi Eisenkot "is like Netanyahu in everything related to Iran" after the two met on Tuesday, although he added that he had "no intention" o
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel
+6. Christmas Truce in Ukraine Mostly Holds, So Far  [USA, Économie, Géopolitique]  (2 source(s) : NYT - World (A), The Guardian - World (A))
+   Résumé : Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Announcing the start of the ceasefire last night, Donald Trump said he expected both sides to honour the truce. Wri
+   - NYT - World : https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
+   - The Guardian - World : https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates
+   - NYT - World : https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
 
-8. Oil price falls after Trump says no immediate plans for strikes on Iran  [USA, Iran, Économie]  (2 source(s) : Al-Monitor (B), The Guardian - World (A))
-   Résumé : Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of B
-   - The Guardian - World : https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/oil-falls-3-after-trump-says-no-immediate-plans-iran-strikes
+7. Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France  [Europe, Iran]  (2 source(s) : France 24 (A), Le Monde - International (A))
+   Résumé : Le président français s'est entretenu par téléphone, jeudi, avec son homologue iranien, Massoud Pezeshkian. Emmanuel Macron a condamné "des actions hostiles de l'Iran à l'encontre de la France" qui "doivent impérativement cesser". Le président iranien rejette, lui, "fermement" le
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html
+   - France 24 : https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france
+
+8. Pérou : le bilan de la coulée de boue s’alourdit à 61 morts  [Autre]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : 🇵🇪 Au moins 61 personnes sont mortes dans la coulée de boue qui a enseveli des véhicules circulant sur une route des Andes, dans le sud-est du Pérou, selon un nouveau bilan officiel revu à la hausse mercredi.➡️ Survenu lundi soir, le désastre a frappé la localité de San Gabán, à 
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts
+   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes
+   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261224-le-bilan-de-la-coul%C3%A9e-de-boue-dans-les-andes-au-p%C3%A9rou-s-alourdit-%C3%A0-61-morts
