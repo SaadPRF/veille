@@ -1,49 +1,46 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 29/12/2026 17:18 (heure du Maroc)
+Paquet du 29/12/2026 23:42 (heure du Maroc)
 
-1. EN DIRECT, Cuba : une réunion d’urgence du Conseil de sécurité des Nations unies se tiendra mardi à 16 heures  [USA, Géopolitique]  (4 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A), RFI (A))
-   Résumé : « Le 29 décembre, à 10 heures, heure de New York, le Conseil de sécurité de l’ONU tiendra une réunion d’urgence demandée par la Russie et la Chine en lien avec l’usage illégal de la force par les Etats-Unis contre Cuba », a annoncé la mission russe auprès des Nations unies, lundi
-   - Le Monde - International : https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-se-tiendra-mardi-a-16-heures_6826037_3210.html
-   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence
-   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-en-direct-sous-la-menace-nouvelles-frappes-americaines-etats-unis-europe-donald-trump-condamnation-onu
-
-2. Gaza : le bilan de la guerre dépasse les 75 000 morts, selon les autorités sanitaires  [Israël, Géopolitique]  (4 source(s) : Euronews FR (B), France 24 (A), RFI (A), TelQuel (B))
-   Résumé : Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, "des milliers de personnes s
-   - Euronews FR : https://fr.euronews.com/2026/12/29/gaza-le-bilan-de-la-guerre-depasse-les-75-000-morts-selon-les-autorites-sanitaires
-   - France 24 : https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9
-   - RFI : https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9
-
-3. L'Ukraine et la Russie annoncent un nouvel échange de 1400 prisonniers  [Géopolitique]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A), RFI (A))
+1. L'Ukraine et la Russie annoncent un nouvel échange de 1400 prisonniers  [Géopolitique]  (4 source(s) : Euronews FR (B), France 24 (A), Le Monde - International (A), RFI (A))
    Résumé : C'est un nouvel échange de prisonniers entre la Russie et l'Ukraine. La nouvelle était attendue, mais elle a été confirmée par Kiev et Moscou. L'échange doit avoir lieu mercredi 30 décembre. Au total, ce sont 700 prisonniers de chaque camp, qui pourront retrouver la liberté et le
    - RFI : https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers
    - Euronews FR : https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine
    - Le Monde - International : https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html
 
-4. Death toll keeps rising in Gaza despite Israel’s change of leadership  [Israël, Golfe, Géopolitique]  (2 source(s) : Middle East Eye (C), The Guardian - World (A))
+2. REPLAY : réunion du Conseil de sécurité de l'ONU après les frappes sur Cuba  [USA, Géopolitique]  (3 source(s) : France 24 (A), Hespress FR (B), RFI (A))
+   Résumé : Le secrétaire général de l'ONU Antonio Guterres a de nouveau condamné ce mardi 29 décembre les frappes américaines sur Cuba, appelant les deux pays à "renoncer à toute action militaire et à faire preuve de la plus grande retenue", lors d'une réunion du Conseil de sécurité. Le rep
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261229-replay-r%C3%A9union-du-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-apr%C3%A8s-les-frappes-sur-cuba
+   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence
+   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-en-direct-sous-la-menace-nouvelles-frappes-americaines-etats-unis-europe-donald-trump-condamnation-onu
+
+3. Death toll keeps rising in Gaza despite Israel’s change of leadership  [Israël, Golfe, Géopolitique]  (2 source(s) : Middle East Eye (C), The Guardian - World (A))
    Résumé : About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gad
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government
    - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000
    - Middle East Eye : https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor
 
-5. Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie  [Géopolitique]  (3 source(s) : Euronews FR (B), Le Monde - International (A), RFI (A))
-   Résumé : Cinq jours après l'intrusion d'un missile de croisière russe chargé d'explosifs dans le ciel finlandais, le chef du Kremlin a appelé son homologue Alexander Stubb. Il a évoqué un problème technique, tandis qu'Helsinki dit avoir reçu des excuses et prévient que l'incident ne doit 
-   - RFI : https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie
-   - Euronews FR : https://fr.euronews.com/2026/12/28/incursion-dun-missile-de-croisiere-en-finlande-poutine-reconnait-la-responsabilite-de-la-r
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html
+4. Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report  [USA, Israël, Iran]  (2 source(s) : Al-Monitor (B), Middle East Eye (C))
+   Résumé : Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report US President Donald Trump received information last year from Israeli intelligence indicating Iran delivered drones to Cuba for use against the US, Reuters reported on Tuesday, citing three people wit
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat
+
+5. Espagne : le roi Felipe VI charge le conservateur Alberto Nuñez Feijoo de former un gouvernement  [Algérie/Espagne, USA]  (2 source(s) : Euronews FR (B), Le Monde - International (A))
+   Résumé : Lors des élections anticipées de novembre, le Parti populaire est arrivé en tête avec 132 sièges, sans toutefois atteindre les 176 nécessaires pour obtenir la majorité absolue au Congrès des députés.
+   - Euronews FR : https://fr.euronews.com/2026/12/29/espagne-le-roi-felipe-vi-charge-le-conservateur-alberto-nunez-feijoo-de-former-un-gouverne
+   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html
 
 6. Cuba : les frappes américaines ont violé le droit international, affirme le chef de l'ONU  [USA, Économie, Géopolitique]  (2 source(s) : Euronews FR (B), France 24 (A))
    Résumé : Des frappes américaines ont touché le port de La Havane, à Cuba, ce lundi 28 décembre. "La Charte des Nations unies est sans ambiguïté", rappelle Reed Brody, avocat spécialisé dans les crimes de guerre. Selon lui, "à première vue, Trump a commis un crime international".
    - Euronews FR : https://fr.euronews.com/2026/12/29/cuba-les-frappes-americaines-ont-viole-le-droit-international-affirme-le-chef-de-lonu
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-international
 
-7. Law Experts Condemn Strike on Cuba  [USA]  (3 source(s) : Al Jazeera (B), Middle East Eye (C), NYT - World (A))
-   Résumé : Over 100 international law experts condemn US attack on Cuba as ‘act of aggression’ More than 100 US-based international law experts have condemned Washington’s bombing of Cuba as “an act of aggression in manifest violation of the United Nations Charter”, in a joint statement pub
-   - NYT - World : https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/over-100-international-law-experts-condemn-us-attack-cuba-act-aggression
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss
-
-8. Trump’s Strike on Cuba Could Embolden China on Taiwan  [USA, Géopolitique]  (2 source(s) : Al Jazeera (B), NYT - World (A))
-   Résumé : Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.
+7. What Trump’s Cuba strike could mean for China’s Taiwan plans  [USA, Géopolitique]  (2 source(s) : CNBC (B), NYT - World (A))
+   Résumé : Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that an export controls bill has passed.
+   - CNBC : https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html
    - NYT - World : https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss
+
+8. Air strikes target Ras Isa port in Yemen's Hodeidah  [Iran, Golfe]  (2 source(s) : Middle East Eye (C), NYT - World (A))
+   Résumé : Air strikes target Ras Isa port in Yemen's Hodeidah The Saudi-led coalition said on Tuesday that it struck and destroyed Houthi workshops used to assemble components for ballistic missiles and drones. Spokesperson Turki al-Maliki wrote in a post on social media that coalition for
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-target-ras-isa-port-yemens-hodeidah
+   - NYT - World : https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html
