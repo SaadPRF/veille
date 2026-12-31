@@ -1,39 +1,44 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 31/12/2026 06:27 (heure du Maroc)
+Paquet du 31/12/2026 17:14 (heure du Maroc)
 
-1. France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027  [Europe, Économie]  (3 source(s) : France 24 (A), Le Monde - Politique (A), RFI (A))
+1. Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes  [USA, Israël, Iran, Économie, Géopolitique]  (4 source(s) : BBC - World (A), Middle East Eye (C), NYT - Politics (A), The Guardian - World (A))
+   Résumé : Iran 'loaded, locked' as Trump reportedly mulls new strikes Iran's top diplomat on Thursday warned Tehran was "loaded and locked" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, w
+   - BBC - World : https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes
+   - NYT - Politics : https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
+
+2. Dozens feared dead after avalanche ‘buries’ Kashmir village  [USA, Golfe]  (4 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A), The Guardian - World (A))
+   Résumé : Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in th
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades
+   - NYT - World : https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss
+
+3. France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027  [Europe, Économie]  (3 source(s) : France 24 (A), Le Monde - Politique (A), RFI (A))
    Résumé : Dans ses décisions, rendues mercredi 30 décembre, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photo
    - RFI : https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027
    - Le Monde - Politique : https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html
    - France 24 : https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP
 
-2. FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv  [Israël, Golfe]  (2 source(s) : BBC - Moyen-Orient (A), NYT - World (A))
-   Résumé : The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.
-   - NYT - World : https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
-   - BBC - Moyen-Orient : https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss
-
-3. US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review  [Israël, Iran, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
-   Résumé : The US-Israeli war with Iran upended the Middle East in 2026, killing Supreme Leader Ali Khamenei, drawing in the Gulf states and choking traffic through the Strait of Hormuz.
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review
-
-4. Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years  [USA, Géopolitique]  (2 source(s) : BBC - World (A), NYT - Politics (A))
-   Résumé : The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+4. Trump signs bill banning Chinese car sales in US until at least 2042  [USA, Géopolitique]  (3 source(s) : BBC - World (A), NYT - Politics (A), The Guardian - World (A))
+   Résumé : Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
    - NYT - Politics : https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
    - BBC - World : https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
 
-5. ‘51 years’ of US-Iran tension: why Trump’s timeline has shifted  [USA, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
-   Résumé : President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature an
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline
+5. Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes  [USA, Iran, Géopolitique]  (2 source(s) : Al-Monitor (B), NYT - World (A))
+   Résumé : (Refiles to correct update number) By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to all-out warfare after US President Donald Trump's top security officials met to discuss next steps i
+   - NYT - World : https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes
 
-6. Trump Weighs New Round of Major Strikes Against Iran  [USA, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : NYT - Politics (A))
-   Résumé : Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.
-   - NYT - Politics : https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
+6. Israel aims to revive India-Middle East-Europe economic corridor plan  [Europe, Israël, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
+   Résumé : By Steven Scheer TEL AVIV, Dec 31 (Reuters) - Israel said on Thursday it aims to move forward on a long-delayed plan to help link shipping corridors between Europe and South Asia via the Middle East. The European Union, India, Saudi Arabia, the United Arab Emirates, the US and ot
+   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/israel-aims-revive-india-middle-east-europe-economic-corridor-plan
 
-7. Maroc-Israël : Nasser Bourita et Liran Avisar Ben Horin veulent élargir les échanges commerciaux  [Maroc, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : TelQuel (B))
-   Résumé : Deux semaines après la nomination de la première ambassadrice du Maroc en Israël, Nasser Bourita et la ministre israélienne des Finances, Liran Avisar Ben-Horin, se sont entretenus sur le renforcement des relations commerciales entre les deux pays et le développement de projets c
-   - TelQuel : https://telquel.ma/instant-t/2026/12/30/maroc-israel-nasser-bourita-et-liran-avisar-ben-horin-veulent-elargir-les-echanges-commerciaux_2025352/
+7. Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll  [USA, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : NYT - Moyen-Orient (A))
+   Résumé : Reports that President Trump is considering a resumption of attacks have jolted oil traders.
+   - NYT - Moyen-Orient : https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 
-8. How Spain's right-wing shift exposes contradictions in Morocco's foreign policy  [Maroc, Algérie/Espagne, Israël, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Middle East Eye (C))
-   Résumé : How Spain's right-wing shift exposes contradictions in Morocco's foreign policy Spain's right-wing shift threatens to expose the contradictions in Morocco 's foreign policy, as the incoming government looks to cultivate strong ties with Israel while pursuing a harder line towards
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/how-spains-right-wing-shift-exposes-contradictions-moroccos-foreign
+8. Carburants : le gasoil et l’essence attendus en baisse  [Maroc, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Hespress FR (B))
+   Résumé : Les prix des carburants au Maroc devraient connaître une baisse à partir de minuit ce soir, qui pourrait ramener le prix du gasoil sous la barre des 15 dirhams le litre, pour la première fois depuis le déclenchement de la guerre entre les États-Unis et l’Iran, en février dernier.
+   - Hespress FR : https://fr.hespress.com/502430-carburants-le-gasoil-et-lessence-attendus-en-baisse.html
