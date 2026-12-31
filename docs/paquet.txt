@@ -1,6 +1,6 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 30/12/2026 23:40 (heure du Maroc)
+Paquet du 31/12/2026 06:27 (heure du Maroc)
 
 1. France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027  [Europe, Économie]  (3 source(s) : France 24 (A), Le Monde - Politique (A), RFI (A))
    Résumé : Dans ses décisions, rendues mercredi 30 décembre, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photo
@@ -8,36 +8,32 @@ Paquet du 30/12/2026 23:40 (heure du Maroc)
    - Le Monde - Politique : https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html
    - France 24 : https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP
 
-2. Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump  [USA]  (3 source(s) : France 24 (A), RFI (A), TelQuel (B))
-   Résumé : Donald Trump a affirmé mardi que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane, alors que de nombreux pays ont exhorté Washington à s’abstenir de toute nouvelle agression. Au cours d’un dîner dans sa résidence d
-   - TelQuel : https://telquel.ma/instant-t/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump_2025333/
-   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane
-   - France 24 : https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes
-
-3. Yemen’s Houthis claim attacks on Saudi ports, airport and power station  [Iran, Golfe, Géopolitique]  (2 source(s) : Al Jazeera (B), The Guardian - World (A))
-   Résumé : British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been 
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station
-   - Al Jazeera : https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss
-
-4. FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv  [Israël, Golfe]  (2 source(s) : BBC - Moyen-Orient (A), NYT - World (A))
+2. FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv  [Israël, Golfe]  (2 source(s) : BBC - Moyen-Orient (A), NYT - World (A))
    Résumé : The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.
    - NYT - World : https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
    - BBC - Moyen-Orient : https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss
 
-5. Interdit d'exporter sa viande vers l'UE, le Brésil menace de prendre des mesures de «réciprocité»  [Europe, Économie, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
-   Résumé : Après la suspension des importations de viande bovine, de volaille et de miel brésiliens par l'Union européenne, le gouvernement de Lula a dénoncé mardi 29 décembre des restrictions injustifiées et un traitement discriminatoire, et menacé de mesures de rétorsion en retour, dans u
-   - RFI : https://www.rfi.fr/fr/am%C3%A9riques/20261230-interdit-d-exporter-sa-viande-vers-l-ue-le-br%C3%A9sil-menace-de-prendre-des-mesures-de-r%C3%A9ciprocit%C3%A9
-   - Le Monde - International : https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html
-
-6. US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review  [Israël, Iran, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
+3. US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review  [Israël, Iran, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
    Résumé : The US-Israeli war with Iran upended the Middle East in 2026, killing Supreme Leader Ali Khamenei, drawing in the Gulf states and choking traffic through the Strait of Hormuz.
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review
 
-7. Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba  [USA, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
-   Résumé : Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de "protéger le territoire américain face à une menace militaire of
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba
-   - Le Monde - International : https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html
+4. Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years  [USA, Géopolitique]  (2 source(s) : BBC - World (A), NYT - Politics (A))
+   Résumé : The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+   - NYT - Politics : https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
+   - BBC - World : https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
 
-8. Maroc-Israël : Nasser Bourita et Liran Avisar Ben Horin veulent élargir les échanges commerciaux  [Maroc, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : TelQuel (B))
+5. ‘51 years’ of US-Iran tension: why Trump’s timeline has shifted  [USA, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+   Résumé : President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature an
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline
+
+6. Trump Weighs New Round of Major Strikes Against Iran  [USA, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : NYT - Politics (A))
+   Résumé : Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.
+   - NYT - Politics : https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
+
+7. Maroc-Israël : Nasser Bourita et Liran Avisar Ben Horin veulent élargir les échanges commerciaux  [Maroc, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : TelQuel (B))
    Résumé : Deux semaines après la nomination de la première ambassadrice du Maroc en Israël, Nasser Bourita et la ministre israélienne des Finances, Liran Avisar Ben-Horin, se sont entretenus sur le renforcement des relations commerciales entre les deux pays et le développement de projets c
    - TelQuel : https://telquel.ma/instant-t/2026/12/30/maroc-israel-nasser-bourita-et-liran-avisar-ben-horin-veulent-elargir-les-echanges-commerciaux_2025352/
+
+8. How Spain's right-wing shift exposes contradictions in Morocco's foreign policy  [Maroc, Algérie/Espagne, Israël, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Middle East Eye (C))
+   Résumé : How Spain's right-wing shift exposes contradictions in Morocco's foreign policy Spain's right-wing shift threatens to expose the contradictions in Morocco 's foreign policy, as the incoming government looks to cultivate strong ties with Israel while pursuing a harder line towards
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/how-spains-right-wing-shift-exposes-contradictions-moroccos-foreign
