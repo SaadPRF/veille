@@ -1,12 +1,12 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 31/12/2026 17:14 (heure du Maroc)
+Paquet du 31/12/2026 23:39 (heure du Maroc)
 
-1. Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes  [USA, Israël, Iran, Économie, Géopolitique]  (4 source(s) : BBC - World (A), Middle East Eye (C), NYT - Politics (A), The Guardian - World (A))
-   Résumé : Iran 'loaded, locked' as Trump reportedly mulls new strikes Iran's top diplomat on Thursday warned Tehran was "loaded and locked" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, w
+1. Iran warns it is 'locked and loaded' as US weighs renewed attacks  [USA, Israël, Iran, Économie, Géopolitique]  (5 source(s) : Al-Monitor (B), BBC - World (A), Middle East Eye (C), NYT - Politics (A), The Guardian - World (A))
+   Résumé : Iran warns it is 'locked and loaded' as US weighs renewed attacks Iranian Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is "locked and loaded", following a New York Times (NYT) report saying US President Donald Trump is "seriously weighing" a renewe
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks
+   - Middle East Eye : https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks
    - BBC - World : https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes
-   - NYT - Politics : https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
 
 2. Dozens feared dead after avalanche ‘buries’ Kashmir village  [USA, Golfe]  (4 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A), The Guardian - World (A))
    Résumé : Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in th
@@ -14,31 +14,37 @@ Paquet du 31/12/2026 17:14 (heure du Maroc)
    - NYT - World : https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
    - BBC - World : https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss
 
-3. France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027  [Europe, Économie]  (3 source(s) : France 24 (A), Le Monde - Politique (A), RFI (A))
-   Résumé : Dans ses décisions, rendues mercredi 30 décembre, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photo
-   - RFI : https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027
-   - Le Monde - Politique : https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html
-   - France 24 : https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP
-
-4. Trump signs bill banning Chinese car sales in US until at least 2042  [USA, Géopolitique]  (3 source(s) : BBC - World (A), NYT - Politics (A), The Guardian - World (A))
+3. Trump signs bill banning Chinese car sales in US until at least 2042  [USA, Géopolitique]  (3 source(s) : BBC - World (A), NYT - Politics (A), The Guardian - World (A))
    Résumé : Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap
    - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
    - NYT - Politics : https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
    - BBC - World : https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
 
-5. Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes  [USA, Iran, Géopolitique]  (2 source(s) : Al-Monitor (B), NYT - World (A))
-   Résumé : (Refiles to correct update number) By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to all-out warfare after US President Donald Trump's top security officials met to discuss next steps i
-   - NYT - World : https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes
+4. Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie  [USA, Géopolitique]  (3 source(s) : Euronews FR (B), France 24 (A), ONU Info (FR) (A))
+   Résumé : À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, dur
+   - France 24 : https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie
+   - ONU Info (FR) : https://news.un.org/feed/view/fr/story/2026/12/1160097
 
-6. Israel aims to revive India-Middle East-Europe economic corridor plan  [Europe, Israël, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
-   Résumé : By Steven Scheer TEL AVIV, Dec 31 (Reuters) - Israel said on Thursday it aims to move forward on a long-delayed plan to help link shipping corridors between Europe and South Asia via the Middle East. The European Union, India, Saudi Arabia, the United Arab Emirates, the US and ot
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/israel-aims-revive-india-middle-east-europe-economic-corridor-plan
+5. Trump raises US auto tariffs on Canada in trade war escalation  [USA, Géopolitique]  (3 source(s) : BBC - World (A), CNBC (B), The Guardian - World (A))
+   Résumé : However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade 
+   - BBC - World : https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
+   - CNBC : https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
+   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts
 
-7. Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll  [USA, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : NYT - Moyen-Orient (A))
-   Résumé : Reports that President Trump is considering a resumption of attacks have jolted oil traders.
-   - NYT - Moyen-Orient : https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
+6. Fireworks, drones and bell tolling at new year celebrations across the world  [Golfe]  (3 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A))
+   Résumé : Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.
+   - BBC - World : https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss
+   - NYT - World : https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
+   - Al Jazeera : https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss
 
-8. Carburants : le gasoil et l’essence attendus en baisse  [Maroc, Iran, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Hespress FR (B))
-   Résumé : Les prix des carburants au Maroc devraient connaître une baisse à partir de minuit ce soir, qui pourrait ramener le prix du gasoil sous la barre des 15 dirhams le litre, pour la première fois depuis le déclenchement de la guerre entre les États-Unis et l’Iran, en février dernier.
-   - Hespress FR : https://fr.hespress.com/502430-carburants-le-gasoil-et-lessence-attendus-en-baisse.html
+7. Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias  [USA, Iran, Géopolitique]  (2 source(s) : Euronews FR (B), France 24 (A))
+   Résumé : Le président américain n'exclut pas une nouvelle série de frappes contre l'Iran. Le sujet aurait été évoqué lors d'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vice-président JD Vance et le chef de la diplomatie américaine Marco Rubio, précise
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias
+   - Euronews FR : https://fr.euronews.com/2026/12/31/trump-envisagerait-de-nouvelles-frappes-militaires-contre-liran-selon-les-medias-americain
+   - France 24 : https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion
+
+8. Trump says US working to get stranded Americans out of Cuba  [USA, Israël]  (2 source(s) : BBC - World (A), The Guardian - World (A))
+   Résumé : Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted
+   - BBC - World : https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
+   - The Guardian - World : https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
