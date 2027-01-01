@@ -1,46 +1,49 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 01/01/2027 06:59 (heure du Maroc)
+Paquet du 01/01/2027 17:28 (heure du Maroc)
 
-1. At least 60 dead after avalanche buries Kashmir village  [USA, Golfe]  (4 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A), The Guardian - World (A))
-   Résumé : Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in th
-   - BBC - World : https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss
-   - The Guardian - World : https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades
-   - NYT - World : https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
-
-2. Iran warns it is 'locked and loaded' as US weighs renewed attacks  [USA, Israël, Iran, Économie, Géopolitique]  (3 source(s) : Al-Monitor (B), BBC - World (A), Middle East Eye (C))
-   Résumé : Iran warns it is 'locked and loaded' as US weighs renewed attacks Iranian Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is "locked and loaded", following a New York Times (NYT) report saying US President Donald Trump is "seriously weighing" a renewe
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks
-   - Middle East Eye : https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks
-   - BBC - World : https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss
-
-3. Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks  [USA, Iran, Golfe, Géopolitique]  (2 source(s) : Al Jazeera (B), Al-Monitor (B))
-   Résumé : By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - US President Donald Trump said on Thursday that there was "nothing imminent" planned against Iran as his top security officials weighed their next steps in a conflict that has engulfed the re
+1. Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks  [USA, Iran, Golfe, Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), Middle East Eye (C), NYT - World (A))
+   Résumé : Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks US President Donald Trump said that there was "nothing imminent" planned against Iran as his top security officials weighed their next steps in a war that has engulfed the region, while Tehran signaled p
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks
+   - NYT - World : https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks
-   - Al Jazeera : https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss
-   - Al Jazeera : https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss
 
-4. Fireworks, drones and bell tolling at new year celebrations across the world  [Golfe]  (3 source(s) : Al Jazeera (B), BBC - World (A), NYT - World (A))
-   Résumé : Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.
-   - BBC - World : https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss
-   - NYT - World : https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
-   - Al Jazeera : https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss
+2. Gaza : 13 morts dont deux enfants dans des frappes israéliennes  [Israël, Géopolitique]  (3 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A))
+   Résumé : Treize personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé le secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement Hamas. Selon la Défense civile, organisation de premiers s
+   - Hespress FR : https://fr.hespress.com/502493-gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes.html
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens
+   - France 24 : https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes
 
-5. Trump says US working to get stranded Americans out of Cuba  [USA, Israël]  (2 source(s) : BBC - World (A), The Guardian - World (A))
+3. Guerre en Ukraine : une trêve de Nouvel an fragile  [Géopolitique]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
+   Résumé : Le cessez-le-feu du Nouvel An entre Moscou et Kiev semble globalement tenir ce vendredi 1er janvier, malgré les accusations russes de violations sur la ligne de front et des attaques de drones et des bombardements dénoncés par l'armée ukrainienne, provoquant la mort de six nouvea
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile
+   - Le Monde - International : https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html
+   - RFI : https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front
+
+4. Trump raises Canada car tariffs: Why it’s a major escalation of trade war  [USA, Géopolitique]  (3 source(s) : Al Jazeera (B), BBC - World (A), CNBC (B))
+   Résumé : The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
+   - Al Jazeera : https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss
+   - BBC - World : https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
+   - CNBC : https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
+
+5. L'Union européenne met fin à ses importations de gaz naturel liquéfié russe  [Europe, Économie, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
+   Résumé : Pour certains, c’est une décision qui intervient bien trop tard, pour d’autres, elle est précipitée: depuis ce vendredi 1er janvier, l’Union européenne (UE) n’importe plus de gaz naturel liquéfié russe, dont l’Europe était extrêmement dépendante avant le début de la guerre en Ukr
+   - RFI : https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe
+   - Le Monde - International : https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html
+
+6. Trump says US working to get stranded Americans out of Cuba  [USA, Israël]  (2 source(s) : BBC - World (A), The Guardian - World (A))
    Résumé : Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted
    - BBC - World : https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
    - The Guardian - World : https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
 
-6. Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias  [USA, Iran, Géopolitique]  (2 source(s) : Euronews FR (B), France 24 (A))
-   Résumé : Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi que son pays était « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes contre l'Iran, selon plusieurs informations de presse.
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias
-   - Euronews FR : https://fr.euronews.com/2026/12/31/trump-envisagerait-de-nouvelles-frappes-militaires-contre-liran-selon-les-medias-americain
+7. Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say  [Israël]  (3 source(s) : BBC - World (A), Middle East Eye (C), The Guardian - World (A))
+   Résumé : Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisen
+   - BBC - World : https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss
+   - The Guardian - World : https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn
 
-7. Israel aims to revive India-Middle East-Europe economic corridor plan  [Europe, Israël, Golfe, Économie, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : Al-Monitor (B))
-   Résumé : By Steven Scheer TEL AVIV, Dec 31 (Reuters) - Israel said on Thursday it aims to move forward on a long-delayed plan to help link shipping corridors between Europe and South Asia via the Middle East. The European Union, India, Saudi Arabia, the United Arab Emirates, the US and ot
-   - Al-Monitor : https://www.al-monitor.com/originals/2026/12/israel-aims-revive-india-middle-east-europe-economic-corridor-plan
-
-8. Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde  [Europe, Géopolitique]  (2 source(s) : France 24 (A), RFI (A))
-   Résumé : Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays accueillent tour à tour la nouvelle année. Tour d
-   - RFI : https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde
-   - France 24 : https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde
+8. Tens of thousands rally in Istanbul in support of Palestine  [Israël, Géopolitique]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), Middle East Eye (C))
+   Résumé : Istanbul Gaza march: Thousands rally for Palestine on New Year's Day Thousands of people demonstrated in support of Palestine in Istanbul on Friday, the fourth year in a row that such a march has been held on New Year's Day, criticising Israel for the genocide in Gaza and calling
+   - Al Jazeera : https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss
+   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day
+   - Al-Monitor : https://www.al-monitor.com/originals/2027/01/tens-thousands-join-gaza-rally-istanbul
