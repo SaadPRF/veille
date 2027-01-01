@@ -1,6 +1,6 @@
 Analyse ces événements avec ma grille habituelle : En clair, faits clés, contexte, acteurs et intérêts, scénarios, mon avis (jugement sur les faits) et niveau de confiance (fiable / moyenne / basse). Utilise UNIQUEMENT les titres, résumés et liens ci-dessous, sans recherche web. Détaille les 3 plus importants, le reste en 2 lignes. Les lettres A/B/C indiquent la fiabilité des sources (A = institution ou média de référence, B = à croiser, C = ligne marquée). Si une information ne vient que d'un titre ou d'une source, ou d'une source C, dis-le. Sur les sujets de valeurs, expose les positions sans trancher. Ne donne pas de conseil financier.
 
-Paquet du 01/01/2027 17:28 (heure du Maroc)
+Paquet du 01/01/2027 23:42 (heure du Maroc)
 
 1. Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks  [USA, Iran, Golfe, Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), Middle East Eye (C), NYT - World (A))
    Résumé : Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks US President Donald Trump said that there was "nothing imminent" planned against Iran as his top security officials weighed their next steps in a war that has engulfed the region, while Tehran signaled p
@@ -8,33 +8,31 @@ Paquet du 01/01/2027 17:28 (heure du Maroc)
    - NYT - World : https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
    - Al-Monitor : https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks
 
-2. Gaza : 13 morts dont deux enfants dans des frappes israéliennes  [Israël, Géopolitique]  (3 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A))
+2. London offers ‘message of togetherness’ as world welcomes in new year  [Géopolitique]  (4 source(s) : Al Jazeera (B), Al-Monitor (B), NYT - World (A), The Guardian - World (A))
+   Résumé : Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an ap
+   - The Guardian - World : https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks
+   - Al Jazeera : https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss
+   - Al-Monitor : https://www.al-monitor.com/originals/2027/01/world-welcomes-2027-hopes-and-reflection
+
+3. Gaza : 13 morts dont deux enfants dans des frappes israéliennes  [Israël, Géopolitique]  (3 source(s) : France 24 (A), Hespress FR (B), Le Monde - International (A))
    Résumé : Treize personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé le secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement Hamas. Selon la Défense civile, organisation de premiers s
    - Hespress FR : https://fr.hespress.com/502493-gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes.html
    - France 24 : https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens
    - France 24 : https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes
 
-3. Guerre en Ukraine : une trêve de Nouvel an fragile  [Géopolitique]  (3 source(s) : France 24 (A), Le Monde - International (A), RFI (A))
-   Résumé : Le cessez-le-feu du Nouvel An entre Moscou et Kiev semble globalement tenir ce vendredi 1er janvier, malgré les accusations russes de violations sur la ligne de front et des attaques de drones et des bombardements dénoncés par l'armée ukrainienne, provoquant la mort de six nouvea
-   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile
-   - Le Monde - International : https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html
-   - RFI : https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front
+4. Middle East crisis live: Trump says US conducted major strikes on Iran  [USA, Israël, Iran]  (2 source(s) : Middle East Eye (C), The Guardian - World (A))
+   Résumé : President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email The US military conducted strikes on Iran “in a missile, aerial, and drone a
+   - The Guardian - World : https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations
+   - Middle East Eye : https://www.middleeasteye.net/news/explosions-heard-irans-mashhad
 
-4. Trump raises Canada car tariffs: Why it’s a major escalation of trade war  [USA, Géopolitique]  (3 source(s) : Al Jazeera (B), BBC - World (A), CNBC (B))
-   Résumé : The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.
-   - Al Jazeera : https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss
-   - BBC - World : https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
-   - CNBC : https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
-
-5. L'Union européenne met fin à ses importations de gaz naturel liquéfié russe  [Europe, Économie, Géopolitique]  (2 source(s) : Le Monde - International (A), RFI (A))
-   Résumé : Pour certains, c’est une décision qui intervient bien trop tard, pour d’autres, elle est précipitée: depuis ce vendredi 1er janvier, l’Union européenne (UE) n’importe plus de gaz naturel liquéfié russe, dont l’Europe était extrêmement dépendante avant le début de la guerre en Ukr
-   - RFI : https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe
+5. UE : entrée en vigueur de l'interdiction d'importer du GNL russe  [Europe, Économie, Géopolitique]  (2 source(s) : France 24 (A), Le Monde - International (A))
+   Résumé : L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.
+   - France 24 : https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe
    - Le Monde - International : https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html
 
-6. Trump says US working to get stranded Americans out of Cuba  [USA, Israël]  (2 source(s) : BBC - World (A), The Guardian - World (A))
-   Résumé : Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted
-   - BBC - World : https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
-   - The Guardian - World : https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
+6. L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël  [USA, Israël, Iran, Géopolitique] [SOURCE UNIQUE : à vérifier]  (1 source(s) : RFI (A))
+   Résumé : Il n'y a « rien d'imminent » concernant une éventuelle reprise de la guerre contre l'Iran, assure Donald Trump. Mais le président américain prévient : Téhéran « se comporte mal ». Le pensionnaire de la Maison Blanche fait notamment allusion à la poursuite du blocus dans le détroi
+   - RFI : https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl
 
 7. Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say  [Israël]  (3 source(s) : BBC - World (A), Middle East Eye (C), The Guardian - World (A))
    Résumé : Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisen
@@ -42,8 +40,6 @@ Paquet du 01/01/2027 17:28 (heure du Maroc)
    - The Guardian - World : https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank
    - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn
 
-8. Tens of thousands rally in Istanbul in support of Palestine  [Israël, Géopolitique]  (3 source(s) : Al Jazeera (B), Al-Monitor (B), Middle East Eye (C))
-   Résumé : Istanbul Gaza march: Thousands rally for Palestine on New Year's Day Thousands of people demonstrated in support of Palestine in Istanbul on Friday, the fourth year in a row that such a march has been held on New Year's Day, criticising Israel for the genocide in Gaza and calling
-   - Al Jazeera : https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss
-   - Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day
-   - Al-Monitor : https://www.al-monitor.com/originals/2027/01/tens-thousands-join-gaza-rally-istanbul
+8. US and Israel launch airstrikes against Iran as Trump issues new threat  [USA, Israël, Iran] [SOURCE UNIQUE : à vérifier]  (1 source(s) : The Guardian - World (A))
+   Résumé : US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media. Explosions were reported in Tehran, 
+   - The Guardian - World : https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump
